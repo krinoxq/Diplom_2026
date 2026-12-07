@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1008" viewBox="0 0 1500 840"
+     role="img" aria-labelledby="scheme-title scheme-description" xml:lang="ru">
+  <title id="scheme-title">Схема стенд-объекта</title>
+  <desc id="scheme-description">На единственном узле minikube размещены плоскость управления Kubernetes, kubelet и containerd. Узел получает образы из внешнего реестра. В пространстве имён portal работают две реплики web-frontend и одна реплика portal-db. База данных использует постоянный том по запросу portal-db-data и получает учётные данные из Secret portal-db-credentials через переменные среды. В пространстве имён legacy работает одна реплика legacy-batch с нарушениями изоляции privileged и hostPath.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="10" markerHeight="10"
+            refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#303030"/>
+    </marker>
+    <style>
+      text { font-family: Arial, "Liberation Sans", sans-serif; fill: #181818; }
+      .node { fill: #fff; stroke: #222; stroke-width: 2.5; }
+      .group { fill: #f1f1f1; stroke: #555; stroke-width: 1.5; }
+      .card { fill: #fff; stroke: #666; stroke-width: 1.5; }
+      .note { fill: #e6e6e6; stroke: #666; stroke-width: 1.5; }
+      .node-title { font-size: 30px; font-weight: 700; }
+      .heading { font-size: 23px; font-weight: 700; }
+      .name { font-size: 21px; font-weight: 700; }
+      .resource { font-size: 19px; font-weight: 700; }
+      .detail { font-size: 17px; }
+      .annotation { font-size: 18px; font-weight: 700; }
+      .center { text-anchor: middle; }
+      .link { fill: none; stroke: #303030; stroke-width: 1.8; }
+      .directed { marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1500" height="840" fill="#fff"/>
+  <rect class="node" x="30" y="30" width="1180" height="780" rx="6"/>
+  <text class="node-title" x="58" y="78">Узел minikube</text>
+
+  <g aria-label="Плоскость управления">
+    <rect class="group" x="58" y="105" width="1124" height="169" rx="5"/>
+    <text class="heading" x="78" y="141">Плоскость управления</text>
+    <g class="center">
+      <rect class="card" x="78" y="164" width="250" height="86" rx="4"/>
+      <text class="name" x="203" y="200">kube-apiserver</text>
+      <text class="detail" x="203" y="226">Сервер API</text>
+
+      <rect class="card" x="346" y="164" width="250" height="86" rx="4"/>
+      <text class="name" x="471" y="200">etcd</text>
+      <text class="detail" x="471" y="226">Хранилище состояния</text>
+
+      <rect class="card" x="614" y="164" width="250" height="86" rx="4"/>
+      <text class="name" x="739" y="200">kube-scheduler</text>
+      <text class="detail" x="739" y="226">Планировщик подов</text>
+
+      <rect class="card" x="882" y="164" width="280" height="86" rx="4"/>
+      <text class="name" x="1022" y="200">kube-controller-manager</text>
+      <text class="detail" x="1022" y="226">Менеджер контроллеров</text>
+    </g>
+  </g>
+
+  <g aria-label="Компоненты узла">
+    <rect class="group" x="58" y="306" width="397" height="90" rx="5"/>
+    <text class="name" x="78" y="343">kubelet</text>
+    <text class="detail" x="78" y="370">Управление выполнением подов</text>
+
+    <path class="link directed" d="M 455 351 H 487"/>
+    <rect class="group" x="487" y="306" width="437" height="90" rx="5"/>
+    <text class="name" x="507" y="343">containerd</text>
+    <text class="detail" x="507" y="370">Среда выполнения контейнеров</text>
+  </g>
+
+  <g aria-label="Получение образов из внешнего реестра">
+    <rect class="group" x="1258" y="306" width="212" height="90" rx="5"/>
+    <text class="heading center" x="1364" y="359">Реестр образов</text>
+    <path class="link directed" d="M 1258 351 H 924"/>
+    <text class="detail center" x="1052" y="338">Получение образов</text>
+  </g>
+
+  <g aria-label="Пространство имён portal">
+    <rect class="group" x="58" y="435" width="755" height="347" rx="5"/>
+    <text class="heading" x="78" y="473">Пространство имён portal</text>
+
+    <g class="center">
+      <rect class="card" x="78" y="510" width="229" height="106" rx="4"/>
+      <text class="name" x="192.5" y="557">web-frontend</text>
+      <text class="detail" x="192.5" y="583">nginx · реплика 1</text>
+
+      <rect class="card" x="78" y="643" width="229" height="106" rx="4"/>
+      <text class="name" x="192.5" y="690">web-frontend</text>
+      <text class="detail" x="192.5" y="716">nginx · реплика 2</text>
+
+      <rect class="card" x="329" y="510" width="464" height="80" rx="4"/>
+      <text class="name" x="561" y="545">portal-db</text>
+      <text class="detail" x="561" y="571">PostgreSQL · 1 реплика</text>
+
+      <path class="link" d="M 441.5 590 V 609 M 441.5 637 V 660"/>
+      <text class="detail" x="441.5" y="629">Монтирование</text>
+      <rect class="card" x="329" y="660" width="225" height="89" rx="4"/>
+      <text class="resource" x="441.5" y="698">portal-db-data</text>
+      <text class="detail" x="441.5" y="724">Запрос постоянного тома</text>
+
+      <path class="link" d="M 680.5 660 V 637"/>
+      <path class="link directed" d="M 680.5 609 V 590"/>
+      <text class="detail" x="680.5" y="629">Переменные среды</text>
+      <rect class="card" x="568" y="660" width="225" height="89" rx="4"/>
+      <text class="resource" x="680.5" y="698">portal-db-credentials</text>
+      <text class="detail" x="680.5" y="724">Secret · учётные данные</text>
+    </g>
+  </g>
+
+  <g aria-label="Пространство имён legacy">
+    <rect class="group" x="837" y="435" width="345" height="347" rx="5"/>
+    <text class="heading" x="857" y="473">Пространство имён legacy</text>
+
+    <rect class="card" x="857" y="510" width="305" height="80" rx="4"/>
+    <text class="name center" x="1009.5" y="545">legacy-batch</text>
+    <text class="detail center" x="1009.5" y="571">1 реплика</text>
+
+    <path class="link" d="M 1009.5 590 V 615"/>
+    <rect class="note" x="857" y="615" width="305" height="134" rx="4"/>
+    <text class="annotation" x="875" y="651">Нарушения изоляции</text>
+    <text class="detail" x="875" y="681">Режим privileged</text>
+    <text class="detail" x="875" y="710">Тома hostPath</text>
+  </g>
+</svg>
