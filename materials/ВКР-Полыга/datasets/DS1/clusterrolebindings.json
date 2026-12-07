@@ -1,0 +1,119 @@
+{
+  "apiVersion": "rbac.authorization.k8s.io/v1",
+  "kind": "ClusterRoleBindingList",
+  "metadata": {
+    "resourceVersion": "1"
+  },
+  "items": [
+    {
+      "apiVersion": "rbac.authorization.k8s.io/v1",
+      "kind": "ClusterRoleBinding",
+      "metadata": {
+        "name": "cluster-admin-system-masters",
+        "uid": "model-cluster-admin-system-masters",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z"
+      },
+      "subjects": [
+        {
+          "kind": "Group",
+          "name": "system:masters",
+          "apiGroup": "rbac.authorization.k8s.io"
+        }
+      ],
+      "roleRef": {
+        "kind": "ClusterRole",
+        "name": "cluster-admin",
+        "apiGroup": "rbac.authorization.k8s.io"
+      }
+    },
+    {
+      "apiVersion": "rbac.authorization.k8s.io/v1",
+      "kind": "ClusterRoleBinding",
+      "metadata": {
+        "name": "cluster-admin-minikube",
+        "uid": "model-cluster-admin-minikube",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z"
+      },
+      "subjects": [
+        {
+          "kind": "Group",
+          "name": "minikube",
+          "apiGroup": "rbac.authorization.k8s.io"
+        }
+      ],
+      "roleRef": {
+        "kind": "ClusterRole",
+        "name": "cluster-admin",
+        "apiGroup": "rbac.authorization.k8s.io"
+      }
+    },
+    {
+      "apiVersion": "rbac.authorization.k8s.io/v1",
+      "kind": "ClusterRoleBinding",
+      "metadata": {
+        "name": "system:basic-user-system-authenticated",
+        "uid": "model-system:basic-user-system-authenticated",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z"
+      },
+      "subjects": [
+        {
+          "kind": "Group",
+          "name": "system:authenticated",
+          "apiGroup": "rbac.authorization.k8s.io"
+        }
+      ],
+      "roleRef": {
+        "kind": "ClusterRole",
+        "name": "system:basic-user",
+        "apiGroup": "rbac.authorization.k8s.io"
+      }
+    },
+    {
+      "apiVersion": "rbac.authorization.k8s.io/v1",
+      "kind": "ClusterRoleBinding",
+      "metadata": {
+        "name": "system:discovery-system-authenticated",
+        "uid": "model-system:discovery-system-authenticated",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z"
+      },
+      "subjects": [
+        {
+          "kind": "Group",
+          "name": "system:authenticated",
+          "apiGroup": "rbac.authorization.k8s.io"
+        }
+      ],
+      "roleRef": {
+        "kind": "ClusterRole",
+        "name": "system:discovery",
+        "apiGroup": "rbac.authorization.k8s.io"
+      }
+    },
+    {
+      "apiVersion": "rbac.authorization.k8s.io/v1",
+      "kind": "ClusterRoleBinding",
+      "metadata": {
+        "name": "system:public-info-viewer-system-authenticated",
+        "uid": "model-system:public-info-viewer-system-authenticated",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z"
+      },
+      "subjects": [
+        {
+          "kind": "Group",
+          "name": "system:authenticated",
+          "apiGroup": "rbac.authorization.k8s.io"
+        }
+      ],
+      "roleRef": {
+        "kind": "ClusterRole",
+        "name": "system:public-info-viewer",
+        "apiGroup": "rbac.authorization.k8s.io"
+      }
+    }
+  ]
+}

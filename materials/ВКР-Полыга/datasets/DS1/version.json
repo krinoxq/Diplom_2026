@@ -1,0 +1,9 @@
+{
+  "clientVersion": {
+    "gitVersion": "v1.37.3"
+  },
+  "serverVersion": {
+    "gitVersion": "v1.37.0",
+    "platform": "linux/amd64"
+  }
+}

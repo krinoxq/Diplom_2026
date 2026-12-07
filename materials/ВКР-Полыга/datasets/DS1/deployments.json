@@ -1,0 +1,135 @@
+{
+  "apiVersion": "apps/v1",
+  "kind": "DeploymentList",
+  "metadata": {
+    "resourceVersion": "1"
+  },
+  "items": [
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "name": "web-frontend",
+        "uid": "model-web-frontend",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z",
+        "namespace": "portal",
+        "labels": {
+          "app": "web-frontend"
+        }
+      },
+      "spec": {
+        "replicas": 2,
+        "selector": {
+          "matchLabels": {
+            "app": "web-frontend"
+          }
+        },
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "web-frontend"
+            }
+          },
+          "spec": {
+            "serviceAccountName": "web-frontend",
+            "containers": [
+              {
+                "name": "web",
+                "image": "nginx:1.27-alpine"
+              }
+            ]
+          }
+        }
+      },
+      "status": {
+        "readyReplicas": 2,
+        "replicas": 2
+      }
+    },
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "name": "portal-db",
+        "uid": "model-portal-db",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z",
+        "namespace": "portal",
+        "labels": {
+          "app": "portal-db"
+        }
+      },
+      "spec": {
+        "replicas": 1,
+        "selector": {
+          "matchLabels": {
+            "app": "portal-db"
+          }
+        },
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "portal-db"
+            }
+          },
+          "spec": {
+            "serviceAccountName": "portal-db",
+            "containers": [
+              {
+                "name": "portal",
+                "image": "postgres:16-alpine"
+              }
+            ]
+          }
+        }
+      },
+      "status": {
+        "readyReplicas": 1,
+        "replicas": 1
+      }
+    },
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "name": "legacy-batch",
+        "uid": "model-legacy-batch",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z",
+        "namespace": "legacy",
+        "labels": {
+          "app": "legacy-batch"
+        }
+      },
+      "spec": {
+        "replicas": 1,
+        "selector": {
+          "matchLabels": {
+            "app": "legacy-batch"
+          }
+        },
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "legacy-batch"
+            }
+          },
+          "spec": {
+            "serviceAccountName": "legacy-batch",
+            "containers": [
+              {
+                "name": "legacy",
+                "image": "busybox:1.36"
+              }
+            ]
+          }
+        }
+      },
+      "status": {
+        "readyReplicas": 1,
+        "replicas": 1
+      }
+    }
+  ]
+}

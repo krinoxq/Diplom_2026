@@ -1,0 +1,117 @@
+{
+  "apiVersion": "v1",
+  "kind": "PodList",
+  "metadata": {
+    "resourceVersion": "1"
+  },
+  "items": [
+    {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "name": "web-frontend-model-1",
+        "uid": "model-web-frontend-model-1",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z",
+        "namespace": "portal",
+        "labels": {
+          "app": "web-frontend"
+        }
+      },
+      "spec": {
+        "nodeName": "minikube",
+        "serviceAccountName": "web-frontend",
+        "containers": [
+          {
+            "name": "web-frontend",
+            "image": "nginx:1.27-alpine"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running"
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "name": "web-frontend-model-2",
+        "uid": "model-web-frontend-model-2",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z",
+        "namespace": "portal",
+        "labels": {
+          "app": "web-frontend"
+        }
+      },
+      "spec": {
+        "nodeName": "minikube",
+        "serviceAccountName": "web-frontend",
+        "containers": [
+          {
+            "name": "web-frontend",
+            "image": "nginx:1.27-alpine"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running"
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "name": "portal-db-model-1",
+        "uid": "model-portal-db-model-1",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z",
+        "namespace": "portal",
+        "labels": {
+          "app": "portal-db"
+        }
+      },
+      "spec": {
+        "nodeName": "minikube",
+        "serviceAccountName": "portal-db",
+        "containers": [
+          {
+            "name": "portal-db",
+            "image": "postgres:16-alpine"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running"
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Pod",
+      "metadata": {
+        "name": "legacy-batch-model-1",
+        "uid": "model-legacy-batch-model-1",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z",
+        "namespace": "legacy",
+        "labels": {
+          "app": "legacy-batch"
+        }
+      },
+      "spec": {
+        "nodeName": "minikube",
+        "serviceAccountName": "legacy-batch",
+        "containers": [
+          {
+            "name": "legacy-batch",
+            "image": "busybox:1.36"
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running"
+      }
+    }
+  ]
+}

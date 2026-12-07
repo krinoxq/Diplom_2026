@@ -1,0 +1,59 @@
+{
+  "apiVersion": "rbac.authorization.k8s.io/v1",
+  "kind": "ClusterRoleList",
+  "metadata": {
+    "resourceVersion": "1"
+  },
+  "items": [
+    {
+      "apiVersion": "rbac.authorization.k8s.io/v1",
+      "kind": "ClusterRole",
+      "metadata": {
+        "name": "cluster-admin",
+        "uid": "model-cluster-admin",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z"
+      }
+    },
+    {
+      "apiVersion": "rbac.authorization.k8s.io/v1",
+      "kind": "ClusterRole",
+      "metadata": {
+        "name": "view",
+        "uid": "model-view",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z"
+      }
+    },
+    {
+      "apiVersion": "rbac.authorization.k8s.io/v1",
+      "kind": "ClusterRole",
+      "metadata": {
+        "name": "edit",
+        "uid": "model-edit",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z"
+      }
+    },
+    {
+      "apiVersion": "rbac.authorization.k8s.io/v1",
+      "kind": "ClusterRole",
+      "metadata": {
+        "name": "admin",
+        "uid": "model-admin",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z"
+      }
+    },
+    {
+      "apiVersion": "rbac.authorization.k8s.io/v1",
+      "kind": "ClusterRole",
+      "metadata": {
+        "name": "system:basic-user",
+        "uid": "model-system:basic-user",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z"
+      }
+    }
+  ]
+}

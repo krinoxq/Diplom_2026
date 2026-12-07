@@ -1,0 +1,66 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: legacy-batch
+  namespace: legacy
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: legacy-batch-secrets-reader
+  namespace: portal
+subjects:
+  - kind: ServiceAccount
+    name: legacy-batch
+    namespace: legacy
+roleRef:
+  kind: ClusterRole
+  name: view
+  apiGroup: rbac.authorization.k8s.io
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: legacy-batch
+  namespace: legacy
+  labels:
+    app: legacy-batch
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: legacy-batch
+  template:
+    metadata:
+      labels:
+        app: legacy-batch
+    spec:
+      serviceAccountName: legacy-batch
+      hostPID: true
+      hostNetwork: true
+      securityContext:
+        runAsUser: 0
+      containers:
+        - name: batch
+          image: busybox:1.36
+          command: ["sh", "-c", "sleep 3600"]
+          securityContext:
+            privileged: true
+            allowPrivilegeEscalation: true
+            readOnlyRootFilesystem: false
+            capabilities:
+              add: ["SYS_ADMIN", "NET_ADMIN", "DAC_READ_SEARCH"]
+          volumeMounts:
+            - name: host-root
+              mountPath: /host
+            - name: docker-sock
+              mountPath: /var/run/docker.sock
+      volumes:
+        - name: host-root
+          hostPath:
+            path: /
+            type: Directory
+        - name: docker-sock
+          hostPath:
+            path: /var/run/docker.sock
+            type: Socket

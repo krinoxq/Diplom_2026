@@ -1,0 +1,32 @@
+{
+  "apiVersion": "rbac.authorization.k8s.io/v1",
+  "kind": "RoleBindingList",
+  "metadata": {
+    "resourceVersion": "1"
+  },
+  "items": [
+    {
+      "apiVersion": "rbac.authorization.k8s.io/v1",
+      "kind": "RoleBinding",
+      "metadata": {
+        "name": "legacy-batch-secrets-reader",
+        "uid": "model-legacy-batch-secrets-reader",
+        "resourceVersion": "1",
+        "creationTimestamp": "2026-12-07T21:30:00Z",
+        "namespace": "portal"
+      },
+      "subjects": [
+        {
+          "kind": "ServiceAccount",
+          "name": "legacy-batch",
+          "namespace": "legacy"
+        }
+      ],
+      "roleRef": {
+        "kind": "ClusterRole",
+        "name": "view",
+        "apiGroup": "rbac.authorization.k8s.io"
+      }
+    }
+  ]
+}

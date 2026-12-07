@@ -1,0 +1,66 @@
+[INFO] 1 Master Node Security Configuration
+[INFO] 1.1 API Server
+[PASS] 1.1.1 Ensure that the API server pod specification file permissions are set to 600 or more restrictive
+[PASS] 1.1.2 Ensure that the API server pod specification file ownership is set to root:root
+[PASS] 1.1.4 Ensure that the --kubelet-client-certificate and --kubelet-client-key arguments are set as appropriate
+[PASS] 1.1.6 Ensure that the --service-account-key-file argument is set as appropriate
+[PASS] 1.1.7 Ensure that the --etcd-certfile and --etcd-keyfile arguments are set as appropriate
+[INFO] 1.2 Scheduler
+[PASS] 1.2.1 Ensure that the --profiling argument is set to false
+[INFO] 1.3 Controller Manager
+[PASS] 1.3.1 Ensure that the --terminated-pod-gc-threshold argument is set as appropriate
+[PASS] 1.3.2 Ensure that the --profiling argument is set to false
+[INFO] 1.4 Configuration Files
+[PASS] 1.4.1 Ensure that the API server pod specification file permissions are set to 600 or more restrictive
+
+[INFO] 2 Etcd Node Configuration
+[INFO] 2 Etcd Node Configuration Checks
+[PASS] 2.1 Ensure that the --cert-file and --key-file arguments are set as appropriate
+[PASS] 2.2 Ensure that the --client-cert-auth argument is set to true
+[PASS] 2.3 Ensure that the --auto-tls argument is not set to true
+[WARN] 2.4 Ensure that the --peer-cert-file and --peer-key-file arguments are set as appropriate
+[WARN] 2.5 Ensure that the --peer-client-cert-auth argument is set to true
+
+[INFO] 3 Control Plane Configuration
+[INFO] 3.1 Authentication and Authorization
+[PASS] 3.1.1 Client certificate authentication should not be used for users
+[INFO] 3.2 Logging
+[WARN] 3.2.1 Ensure that a minimal audit policy is created
+[WARN] 3.2.2 Ensure that the audit policy covers key security concerns
+
+[INFO] 4 Worker Node Security Configuration
+[INFO] 4.1 Worker Node Configuration Files
+[PASS] 4.1.1 Ensure that the kubelet service file permissions are set to 600 or more restrictive
+[PASS] 4.1.2 Ensure that the kubelet service file ownership is set to root:root
+[PASS] 4.1.5 Ensure that the --client-ca-file argument is set as appropriate
+[PASS] 4.1.9 Ensure that the kubelet --config configuration file has permissions set to 600 or more restrictive
+[INFO] 4.2 Kubelet
+[FAIL] 4.2.1 Ensure that the --anonymous-auth argument is set to false
+[FAIL] 4.2.2 Ensure that the --authorization-mode argument is set to Webhook
+[WARN] 4.2.6 Ensure that the --protect-kernel-defaults argument is set to true
+[WARN] 4.2.9 Ensure that the --event-qps argument is set to 0 or a level which ensures appropriate event capture
+
+[INFO] 5 Kubernetes Policies
+[INFO] 5.1 RBAC and Service Accounts
+[WARN] 5.1.1 Ensure that the cluster-admin role is only used where required
+[WARN] 5.1.3 Ensure that users are not using the default service account
+[WARN] 5.1.5 Ensure that default service accounts are not actively used
+[WARN] 5.1.6 Ensure that Service Account Tokens are only mounted where necessary
+[INFO] 5.2 Pod Security Standards
+[FAIL] 5.2.2 Minimize the admission of privileged containers
+[FAIL] 5.2.3 Minimize the admission of containers wishing to share the host process ID namespace
+[FAIL] 5.2.4 Minimize the admission of containers wishing to share the host network namespace
+[FAIL] 5.2.5 Minimize the admission of containers with allowPrivilegeEscalation
+[FAIL] 5.2.6 Minimize the admission of root containers
+[WARN] 5.2.7 Minimize the admission of containers with the NET_RAW capability
+[WARN] 5.2.8 Minimize the admission of containers with added capabilities
+[FAIL] 5.2.10 Minimize the admission of containers with hostPath volumes
+[INFO] 5.4 Secrets Management
+[WARN] 5.4.1 Prefer using secrets as files over secrets as environment variables
+[INFO] 5.4.2 Consider external secret storage
+
+== Summary ==
+17 checks PASS
+8 checks FAIL
+13 checks WARN
+1 checks INFO

@@ -1,0 +1,11 @@
+namespace,kind,name,replicas,image,service_account,node
+portal,Deployment,web-frontend,2,nginx:1.27-alpine,web-frontend,minikube
+portal,Deployment,portal-db,1,postgres:16-alpine,portal-db,minikube
+legacy,Deployment,legacy-batch,1,busybox:1.36,legacy-batch,minikube
+portal,ServiceAccount,web-frontend,,,,
+portal,ServiceAccount,portal-db,,,,
+legacy,ServiceAccount,legacy-batch,,,,
+portal,ServiceAccount,default,,,,
+legacy,ServiceAccount,default,,,,
+default,ServiceAccount,default,,,,
+kube-system,ServiceAccount,default,,,,
