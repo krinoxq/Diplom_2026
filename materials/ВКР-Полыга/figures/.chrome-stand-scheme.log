@@ -1,8 +1,0 @@
-[23900:24392:1207/234730.240:ERROR:components\os_crypt\async\browser\os_crypt_win.cc:63] Failed to encrypt: Не удается найти указанный файл. (0x2)
-[23900:18860:1207/234730.262:ERROR:chrome\installer\util\google_update_settings_win.cc:272] Failed opening key Software\Google\Update\ClientStateMedium\{8A69D345-D564-463c-AFF1-A69D9E530F96} to set usagestats; result: 5
-[23900:24392:1207/234730.263:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:247] No machine level policy manager exists.
-[23900:4464:1207/234730.297:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:100] Encryption is not available.
-[23900:21044:1207/234730.297:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:100] Encryption is not available.
-[23900:24392:1207/234730.353:WARNING:chrome\browser\extensions\external_registry_loader_win.cc:247] Error observing HKCU: Отказано в доступе. (0x5)
-[23900:18860:1207/234730.354:WARNING:chrome\browser\media\router\discovery\discovery_network_list_win.cc:230] Failed to open WLAN handle: Служба не запущена. (0x426)
-105955 bytes written to file C:\github\Diplom\Diplom_2026\materials\ВКР-Полыга\figures\stand-scheme.png
