@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1060" viewBox="0 0 1800 1060"
+     role="img" aria-labelledby="tree-title tree-description" xml:lang="ru">
+  <title id="tree-title">Дерево угроз и индуцированных рисков стенд-объекта</title>
+  <desc id="tree-description">От корня отходят пять системообразующих угроз. Ослабленная изоляция рабочей нагрузки, недостатки контроля доступа к kubelet и недостаточный контроль целостности образов начинают цепочки 1, 2 и 3. Недостаточный контроль запросов к серверу API и недостаточная защита etcd задают условия для звеньев 2.2 и 2.3–2.4. Из звена 2.1 возможен переход к звену 1.4 и далее к 1.5, где возникает риск для доступности рабочих нагрузок. Пунктиром обозначены условные переходы.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="10" markerHeight="10"
+            refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#303030"/>
+    </marker>
+    <style>
+      text { font-family: Arial, "Liberation Sans", sans-serif; fill: #181818; text-anchor: middle; }
+      .root { fill: #ddd; stroke: #222; stroke-width: 2.5; }
+      .threat { fill: #ededed; stroke: #333; stroke-width: 2; }
+      .risk { fill: #fafafa; stroke: #555; stroke-width: 1.6; }
+      .root-text { font-size: 30px; font-weight: 700; }
+      .threat-text { font-size: 21px; font-weight: 700; }
+      .component { font-size: 20px; font-weight: 700; }
+      .detail { font-size: 18px; }
+      .condition { font-size: 17px; fill: #333; }
+      .end { text-anchor: end; }
+      .start { text-anchor: start; }
+      .link { fill: none; stroke: #303030; stroke-width: 2; }
+      .directed { marker-end: url(#arrow); }
+      .conditional { stroke-dasharray: 8 6; }
+    </style>
+  </defs>
+
+  <rect width="1800" height="1060" fill="#fff"/>
+
+  <g aria-label="Связи корня с системообразующими угрозами">
+    <path class="link" d="M 900 122 V 145 M 210 145 H 1590"/>
+    <path class="link directed" d="M 210 145 V 170"/>
+    <path class="link directed" d="M 555 145 V 170"/>
+    <path class="link directed" d="M 900 145 V 170"/>
+    <path class="link directed" d="M 1245 145 V 170"/>
+    <path class="link directed" d="M 1590 145 V 170"/>
+  </g>
+
+  <g aria-label="Переходы от угроз к звеньям цепочек">
+    <path class="link conditional directed" d="M 210 293 V 350"/>
+    <path class="link directed" d="M 555 293 V 333 H 900 V 350"/>
+    <path class="link conditional directed" d="M 900 293 V 313 H 1140 V 529 H 1099"/>
+    <path class="link conditional" d="M 1245 293 V 789"/>
+    <path class="link conditional directed" d="M 1245 659 H 1099"/>
+    <path class="link conditional directed" d="M 1245 789 H 1099"/>
+    <path class="link conditional directed" d="M 1590 293 V 350"/>
+  </g>
+
+  <g aria-label="Переходы между звеньями цепочек">
+    <path class="link directed" d="M 210 448 V 480"/>
+    <path class="link directed" d="M 210 578 V 610"/>
+    <path class="link directed" d="M 210 708 V 740"/>
+    <path class="link directed" d="M 210 838 V 870"/>
+
+    <path class="link conditional directed" d="M 900 448 V 480"/>
+    <path class="link conditional directed" d="M 900 578 V 610"/>
+    <path class="link conditional directed" d="M 900 708 V 740"/>
+    <path class="link conditional directed" d="M 900 838 V 870"/>
+    <path class="link conditional directed" d="M 701 416 H 421 V 789 H 374"/>
+    <path class="link conditional directed" d="M 701 529 H 672"/>
+
+    <path class="link conditional directed" d="M 1590 448 V 480"/>
+    <path class="link directed" d="M 1590 578 V 610"/>
+    <path class="link directed" d="M 1590 708 V 740"/>
+  </g>
+
+  <rect class="root" x="540" y="32" width="720" height="90"/>
+  <text class="root-text" x="900" y="69">Компрометация инфраструктуры<tspan x="900" y="103">контейнеризации стенд-объекта</tspan></text>
+
+  <g aria-label="Системообразующие угрозы">
+    <rect class="threat" x="46" y="170" width="328" height="123"/>
+    <text class="threat-text" x="210" y="193">Ослабленная изоляция<tspan x="210" y="216">рабочей нагрузки</tspan></text>
+    <text class="detail" x="210" y="239">Привилегированный запуск<tspan x="210" y="259">и тома hostPath</tspan><tspan x="210" y="279">FAIL 5.2.2 и 5.2.10</tspan></text>
+
+    <rect class="threat" x="391" y="170" width="328" height="123"/>
+    <text class="threat-text" x="555" y="199">Недостатки аутентификации<tspan x="555" y="224">и авторизации запросов</tspan><tspan x="555" y="249">к kubelet</tspan></text>
+    <text class="detail" x="555" y="273">FAIL 4.2.1 и 4.2.2</text>
+
+    <rect class="threat" x="736" y="170" width="328" height="123"/>
+    <text class="threat-text" x="900" y="211">Недостаточный контроль<tspan x="900" y="236">запросов на изменение</tspan><tspan x="900" y="261">объектов Kubernetes</tspan></text>
+
+    <rect class="threat" x="1081" y="170" width="328" height="123"/>
+    <text class="threat-text" x="1245" y="211">Недостаточная защита<tspan x="1245" y="236">состояния в etcd и доступа</tspan><tspan x="1245" y="261">к объектам Secret</tspan></text>
+
+    <rect class="threat" x="1426" y="170" width="328" height="123"/>
+    <text class="threat-text" x="1590" y="199">Недостаточный контроль<tspan x="1590" y="224">целостности образов при</tspan><tspan x="1590" y="249">хранении и получении</tspan><tspan x="1590" y="274">из реестра</tspan></text>
+  </g>
+
+  <g aria-label="Цепочка 1. Ослабленная изоляция рабочей нагрузки">
+    <rect class="risk" x="46" y="350" width="328" height="98"/>
+    <text class="component" x="210" y="374">1.1 Рабочая нагрузка<tspan x="210" y="396">legacy-batch</tspan></text>
+    <text class="detail" x="210" y="420">Ц прикладного кода<tspan x="210" y="440">при компрометации нагрузки</tspan></text>
+
+    <rect class="risk" x="46" y="480" width="328" height="98"/>
+    <text class="component" x="210" y="520">1.2 Узел minikube</text>
+    <text class="detail" x="210" y="550">Ц состояния узла</text>
+
+    <rect class="risk" x="46" y="610" width="328" height="98"/>
+    <text class="component" x="210" y="650">1.3 kubelet</text>
+    <text class="detail" x="210" y="680">Ц управления контейнерами</text>
+
+    <rect class="risk" x="46" y="740" width="328" height="98"/>
+    <text class="component" x="210" y="772">1.4 containerd</text>
+    <text class="detail" x="210" y="797">Среда исполнения контейнеров<tspan x="210" y="820">Ц и Д исполнения контейнеров</tspan></text>
+
+    <rect class="risk" x="46" y="870" width="328" height="98"/>
+    <text class="component" x="210" y="902">1.5 Рабочие нагрузки<tspan x="210" y="926">web-frontend и portal-db</tspan></text>
+    <text class="detail" x="210" y="951">Ц и Д рабочих нагрузок</text>
+  </g>
+
+  <g aria-label="Цепочка 2. kubelet, плоскость управления и хранилище etcd">
+    <rect class="risk" x="701" y="350" width="398" height="98"/>
+    <text class="component" x="900" y="380">2.1 kubelet</text>
+    <text class="detail" x="900" y="408">К сведений о подах<tspan x="900" y="431">Ц управления подами</tspan></text>
+
+    <rect class="risk" x="701" y="480" width="398" height="98"/>
+    <text class="component" x="900" y="512">2.2 Сервер API</text>
+    <text class="detail" x="900" y="537">Плоскость управления<tspan x="900" y="560">Ц объектов Kubernetes</tspan></text>
+
+    <rect class="risk" x="445" y="480" width="227" height="98"/>
+    <text class="component" x="558.5" y="505">Рабочие нагрузки</text>
+    <text class="detail" x="558.5" y="527">Ц размещения и<tspan x="558.5" y="547">заданного состояния</tspan><tspan x="558.5" y="567">Д при нарушении работы</tspan></text>
+
+    <rect class="risk" x="701" y="610" width="398" height="98"/>
+    <text class="component" x="900" y="650">2.3 etcd</text>
+    <text class="detail" x="900" y="680">К и Ц состояния кластера</text>
+
+    <rect class="risk" x="701" y="740" width="398" height="98"/>
+    <text class="component" x="900" y="780">2.4 Объекты Secret рабочих нагрузок</text>
+    <text class="detail" x="900" y="810">К хранимых учётных данных</text>
+
+    <rect class="risk" x="701" y="870" width="398" height="98"/>
+    <text class="component" x="900" y="910">2.5 Рабочая нагрузка portal-db</text>
+    <text class="detail" x="900" y="940">К данных СУБД</text>
+  </g>
+
+  <g aria-label="Цепочка 3. Целостность образов">
+    <rect class="risk" x="1426" y="350" width="328" height="98"/>
+    <text class="component" x="1590" y="390">3.1 Реестр образов</text>
+    <text class="detail" x="1590" y="420">Ц содержимого реестра</text>
+
+    <rect class="risk" x="1426" y="480" width="328" height="98"/>
+    <text class="component" x="1590" y="520">3.2 Образ рабочей нагрузки</text>
+    <text class="detail" x="1590" y="550">Ц кода в образе</text>
+
+    <rect class="risk" x="1426" y="610" width="328" height="98"/>
+    <text class="component" x="1590" y="640">3.3 containerd</text>
+    <text class="detail" x="1590" y="668">Ц всех контейнеров из<tspan x="1590" y="691">изменённого образа</tspan></text>
+
+    <rect class="risk" x="1426" y="740" width="328" height="98"/>
+    <text class="component" x="1590" y="764">3.4 Рабочая нагрузка<tspan x="1590" y="786">из изменённого образа</tspan></text>
+    <text class="detail" x="1590" y="810">Ц прикладного сервиса<tspan x="1590" y="830">Д при нарушении его функций</tspan></text>
+  </g>
+
+  <g class="condition" aria-label="Условия распространения рисков">
+    <text class="end" x="884" y="470">API принимает несанкционированный запрос</text>
+    <text class="end" x="884" y="600">Нарушена защита хранилища</text>
+    <text class="end" x="884" y="730">Нарушена защита объектов Secret</text>
+    <text class="end" x="884" y="860">Доступ к СУБД по раскрытым учётным данным</text>
+    <text class="start" x="440" y="754">Д рабочих нагрузок<tspan x="440" y="776">при воздействии на</tspan><tspan x="440" y="798">жизненный цикл контейнеров</tspan></text>
+    <text class="end" x="1574" y="470">Получен изменённый образ</text>
+  </g>
+
+  <g class="detail" aria-label="Условные обозначения">
+    <text class="start" x="46" y="1024">К — конфиденциальность</text>
+    <text class="start" x="320" y="1024">Ц — целостность</text>
+    <text class="start" x="515" y="1024">Д — доступность</text>
+    <path class="link conditional directed" d="M 740 1018 H 800"/>
+    <text class="start" x="817" y="1024">Условный переход</text>
+  </g>
+</svg>
