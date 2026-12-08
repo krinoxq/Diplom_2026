@@ -10,7 +10,7 @@ EPSS-дату, метрики эксплуатации, техники ATT&CK, C
   datasets/DS2/cve-techniques.csv      — связки CVE -> техника ATT&CK
   datasets/DS2/cve-capec.csv           — связки CVE -> CAPEC (name_ru)
   datasets/DS2/cve-countermeasures.csv — связки CVE -> мера (топ-5)
-  datasets/DS3/cve-real-frequencies.csv — реальные частоты для замены ДС-3
+  datasets/DS2/cve-real-frequencies.csv — реальные частоты техник (обогащение ДС-2)
 """
 
 import csv
@@ -19,7 +19,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DS2 = ROOT / "materials" / "ВКР-Полыга" / "datasets" / "DS2"
-DS3 = ROOT / "materials" / "ВКР-Полыга" / "datasets" / "DS3"
 LIB = Path("C:/risk-library-full")
 
 
@@ -148,7 +147,7 @@ def main():
         mf, ef = tech_freq.get(tid, ("", ""))
         n, first, last = facts.get(cve_id, (0, "", ""))
         freq_rows.append([cve_id, tid, tname, mf, ef, n, first, last])
-    dump(DS3 / "cve-real-frequencies.csv",
+    dump(DS2 / "cve-real-frequencies.csv",
          ["cve_id", "technique_id", "technique_name", "tech_mention_frequency",
           "tech_exploitation_frequency", "cve_exploit_facts", "first_fact", "last_fact"],
          freq_rows)
