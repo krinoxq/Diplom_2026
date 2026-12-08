@@ -1,0 +1,12 @@
+50 Остапенко А. Г. Краткие научно-методические рекомендации по формированию и выполнению технических заданий в области обеспечения информационной безопасности / А. Г. Остапенко, М. Е. Волкова, Д. А. Нархов [и др.] // Информация и безопасность. – 2020. – Т. 23, вып. 4. – С. 551–560.
+51 Common Attack Pattern Enumeration and Classification (CAPEC). – Текст : электронный. – URL: https://capec.mitre.org/ (дата обращения: 08.12.2026).
+52 MITRE ATT&CK Enterprise Matrix. – Текст : электронный. – URL: https://attack.mitre.org/matrices/enterprise/ (дата обращения: 08.12.2026).
+53 Cluster Architecture: архитектура кластера Kubernetes. – Текст : электронный. – URL: https://kubernetes.io/docs/concepts/architecture/ (дата обращения: 07.12.2026).
+54 Service: публикация сетевых сервисов в Kubernetes. – Текст : электронный. – URL: https://kubernetes.io/docs/concepts/services-networking/service/ (дата обращения: 07.12.2026).
+55 Authenticating: аутентификация в Kubernetes. – Текст : электронный. – URL: https://kubernetes.io/docs/reference/access-authn-authz/authentication/ (дата обращения: 08.12.2026).
+56 kube-apiserver Audit Configuration (v1): схема события аудита Kubernetes. – Текст : электронный. – URL: https://kubernetes.io/docs/reference/config-api/apiserver-audit.v1/ (дата обращения: 07.12.2026).
+57 Банк данных угроз безопасности информации ФСТЭК России. – Текст : электронный. – URL: https://bdu.fstec.ru/ (дата обращения: 08.12.2026).
+58 CVE-2023-1260: сведения об уязвимости. – Текст : электронный. – URL: https://access.redhat.com/security/cve/cve-2023-1260 (дата обращения: 07.12.2026).
+59 GHSA-cc25-vq59-rcjx: бюллетень безопасности runwasi. – Текст : электронный. – URL: https://github.com/containerd/runwasi/security/advisories/GHSA-cc25-vq59-rcjx (дата обращения: 07.12.2026).
+60 CVE-2025-1974: уязвимость admission-контроллера ingress-nginx. – Текст : электронный. – URL: https://github.com/kubernetes/kubernetes/issues/131009 (дата обращения: 08.12.2026).
+61 База знаний риск-анализа инфраструктур контейнеризации: внутренний информационный ресурс кафедры. – Текст : непосредственный.

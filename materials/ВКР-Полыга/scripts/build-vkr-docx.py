@@ -162,6 +162,19 @@ def main():
     for md in sorted(DRAFT.glob("2.*.md")):
         build_subsection(doc, anchor, md)
 
+    # новые источники главы 2 дописываются в конец списка литературы
+    src_file = DRAFT / "gl2-sources.txt"
+    if src_file.exists():
+        last = next(p for p in reversed(doc.paragraphs) if p.text.strip())
+        for line in src_file.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            p = doc.add_paragraph(style="Normal")
+            last._p.addnext(p._p)
+            last = p
+            p.add_run(line.strip())
+            stats["par"] += 1
+
     doc.save(DST)
 
     check = docx.Document(DST)
