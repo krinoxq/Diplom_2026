@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1750" height="872" font-family="Times New Roman" font-size="13">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="black"/></marker><marker id="arg" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#999"/></marker></defs>
+<rect width="1750" height="872" fill="white"/>
+<line x1="10" y1="20" x2="10" y2="782" stroke="black" stroke-dasharray="4,4"/>
+<rect x="15" y="24" width="145" height="40" fill="white" stroke="black"/>
+<text x="85.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0043</text>
+<text x="85.5" y="56" text-anchor="middle" font-size="11">Разведка</text>
+<ellipse cx="85.5" cy="100" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="85.5" y="104" text-anchor="middle" font-size="12">T1590</text>
+<ellipse cx="85.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="85.5" y="166" text-anchor="middle" font-size="12">T1595</text>
+<ellipse cx="85.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="85.5" y="228" text-anchor="middle" font-size="12">T1592</text>
+<line x1="169" y1="20" x2="169" y2="782" stroke="black" stroke-dasharray="4,4"/>
+<rect x="174" y="24" width="145" height="40" fill="white" stroke="black"/>
+<text x="244.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0002</text>
+<text x="244.5" y="56" text-anchor="middle" font-size="11">Выполнение</text>
+<ellipse cx="244.5" cy="100" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="244.5" y="104" text-anchor="middle" font-size="12">T1574.006</text>
+<ellipse cx="244.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="244.5" y="166" text-anchor="middle" font-size="12">T1574.007</text>
+<ellipse cx="244.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="244.5" y="228" text-anchor="middle" font-size="12">T1574.010</text>
+<ellipse cx="244.5" cy="286" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="244.5" y="290" text-anchor="middle" font-size="12">T1574.011</text>
+<ellipse cx="244.5" cy="348" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="244.5" y="352" text-anchor="middle" font-size="12">T1574.005</text>
+<ellipse cx="244.5" cy="410" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="244.5" y="414" text-anchor="middle" font-size="12">T1574.008</text>
+<ellipse cx="244.5" cy="472" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="244.5" y="476" text-anchor="middle" font-size="12">T1574.002</text>
+<line x1="328" y1="20" x2="328" y2="782" stroke="black" stroke-dasharray="4,4"/>
+<rect x="333" y="24" width="145" height="40" fill="white" stroke="black"/>
+<text x="403.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0003</text>
+<text x="403.5" y="56" text-anchor="middle" font-size="11">Закрепление</text>
+<ellipse cx="403.5" cy="100" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="403.5" y="104" text-anchor="middle" font-size="12">T1505.005</text>
+<ellipse cx="403.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="403.5" y="166" text-anchor="middle" font-size="12">T1542.003</text>
+<ellipse cx="403.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="403.5" y="228" text-anchor="middle" font-size="12">T1542.002</text>
+<ellipse cx="403.5" cy="286" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="403.5" y="290" text-anchor="middle" font-size="12">T1505.003</text>
+<ellipse cx="403.5" cy="348" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="403.5" y="352" text-anchor="middle" font-size="12">T1554</text>
+<line x1="487" y1="20" x2="487" y2="782" stroke="black" stroke-dasharray="4,4"/>
+<rect x="492" y="24" width="145" height="40" fill="white" stroke="black"/>
+<text x="562.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0004</text>
+<text x="562.5" y="56" text-anchor="middle" font-size="11">Повышение привилегий</text>
+<ellipse cx="562.5" cy="100" rx="46" ry="18" fill="#e8e8e8" stroke="black" stroke-width="2"/>
+<text x="562.5" y="104" text-anchor="middle" font-size="12">T1068</text>
+<ellipse cx="562.5" cy="162" rx="46" ry="18" fill="#e8e8e8" stroke="black" stroke-width="2"/>
+<text x="562.5" y="166" text-anchor="middle" font-size="12">T1611</text>
+<ellipse cx="562.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="562.5" y="228" text-anchor="middle" font-size="12">T1548</text>
+<ellipse cx="562.5" cy="286" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="562.5" y="290" text-anchor="middle" font-size="12">T1546.008</text>
+<ellipse cx="562.5" cy="348" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="562.5" y="352" text-anchor="middle" font-size="12">T1543.004</text>
+<ellipse cx="562.5" cy="410" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="562.5" y="414" text-anchor="middle" font-size="12">T1037</text>
+<ellipse cx="562.5" cy="472" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="562.5" y="476" text-anchor="middle" font-size="12">T1543.003</text>
+<ellipse cx="562.5" cy="534" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="562.5" y="538" text-anchor="middle" font-size="12">T1543</text>
+<ellipse cx="562.5" cy="596" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="562.5" y="600" text-anchor="middle" font-size="12">T1546.016</text>
+<ellipse cx="562.5" cy="658" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="562.5" y="662" text-anchor="middle" font-size="12">T1543.001</text>
+<ellipse cx="562.5" cy="720" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="562.5" y="724" text-anchor="middle" font-size="12">T1547</text>
+<line x1="646" y1="20" x2="646" y2="782" stroke="black" stroke-dasharray="4,4"/>
+<rect x="651" y="24" width="145" height="40" fill="white" stroke="black"/>
+<text x="721.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0005</text>
+<text x="721.5" y="56" text-anchor="middle" font-size="11">Защита от обнаружения</text>
+<ellipse cx="721.5" cy="100" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="721.5" y="104" text-anchor="middle" font-size="12">T1562.003</text>
+<ellipse cx="721.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="721.5" y="166" text-anchor="middle" font-size="12">T1036.001</text>
+<ellipse cx="721.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="721.5" y="228" text-anchor="middle" font-size="12">T1027</text>
+<ellipse cx="721.5" cy="286" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="721.5" y="290" text-anchor="middle" font-size="12">T1027.009</text>
+<ellipse cx="721.5" cy="348" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="721.5" y="352" text-anchor="middle" font-size="12">T1562.009</text>
+<ellipse cx="721.5" cy="410" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="721.5" y="414" text-anchor="middle" font-size="12">T1014</text>
+<ellipse cx="721.5" cy="472" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="721.5" y="476" text-anchor="middle" font-size="12">T1562.004</text>
+<ellipse cx="721.5" cy="534" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="721.5" y="538" text-anchor="middle" font-size="12">T1562.001</text>
+<ellipse cx="721.5" cy="596" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="721.5" y="600" text-anchor="middle" font-size="12">T1562.007</text>
+<line x1="805" y1="20" x2="805" y2="782" stroke="black" stroke-dasharray="4,4"/>
+<rect x="810" y="24" width="145" height="40" fill="white" stroke="black"/>
+<text x="880.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0006</text>
+<text x="880.5" y="56" text-anchor="middle" font-size="11">Доступ к учётным данным</text>
+<ellipse cx="880.5" cy="100" rx="46" ry="18" fill="#e8e8e8" stroke="black" stroke-width="2"/>
+<text x="880.5" y="104" text-anchor="middle" font-size="12">T1552</text>
+<ellipse cx="880.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="880.5" y="166" text-anchor="middle" font-size="12">T1539</text>
+<ellipse cx="880.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="880.5" y="228" text-anchor="middle" font-size="12">T1111</text>
+<ellipse cx="880.5" cy="286" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="880.5" y="290" text-anchor="middle" font-size="12">T1552.004</text>
+<line x1="964" y1="20" x2="964" y2="782" stroke="black" stroke-dasharray="4,4"/>
+<rect x="969" y="24" width="145" height="40" fill="white" stroke="black"/>
+<text x="1039.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0007</text>
+<text x="1039.5" y="56" text-anchor="middle" font-size="11">Исследование</text>
+<ellipse cx="1039.5" cy="100" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1039.5" y="104" text-anchor="middle" font-size="12">T1083</text>
+<ellipse cx="1039.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1039.5" y="166" text-anchor="middle" font-size="12">T1040</text>
+<ellipse cx="1039.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1039.5" y="228" text-anchor="middle" font-size="12">T1016</text>
+<ellipse cx="1039.5" cy="286" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1039.5" y="290" text-anchor="middle" font-size="12">T1049</text>
+<ellipse cx="1039.5" cy="348" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1039.5" y="352" text-anchor="middle" font-size="12">T1217</text>
+<ellipse cx="1039.5" cy="410" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1039.5" y="414" text-anchor="middle" font-size="12">T1124</text>
+<ellipse cx="1039.5" cy="472" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1039.5" y="476" text-anchor="middle" font-size="12">T1069</text>
+<ellipse cx="1039.5" cy="534" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1039.5" y="538" text-anchor="middle" font-size="12">T1018</text>
+<ellipse cx="1039.5" cy="596" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1039.5" y="600" text-anchor="middle" font-size="12">T1007</text>
+<line x1="1123" y1="20" x2="1123" y2="782" stroke="black" stroke-dasharray="4,4"/>
+<rect x="1128" y="24" width="145" height="40" fill="white" stroke="black"/>
+<text x="1198.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0008</text>
+<text x="1198.5" y="56" text-anchor="middle" font-size="11">Перемещение внутри сети</text>
+<ellipse cx="1198.5" cy="100" rx="46" ry="18" fill="#e8e8e8" stroke="black" stroke-width="2"/>
+<text x="1198.5" y="104" text-anchor="middle" font-size="12">T1210</text>
+<ellipse cx="1198.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1198.5" y="166" text-anchor="middle" font-size="12">T1080</text>
+<ellipse cx="1198.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1198.5" y="228" text-anchor="middle" font-size="12">T1550.004</text>
+<ellipse cx="1198.5" cy="286" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1198.5" y="290" text-anchor="middle" font-size="12">T1563</text>
+<ellipse cx="1198.5" cy="348" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1198.5" y="352" text-anchor="middle" font-size="12">T1550.001</text>
+<line x1="1282" y1="20" x2="1282" y2="782" stroke="black" stroke-dasharray="4,4"/>
+<rect x="1287" y="24" width="145" height="40" fill="white" stroke="black"/>
+<text x="1357.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0009</text>
+<text x="1357.5" y="56" text-anchor="middle" font-size="11">Сбор данных</text>
+<ellipse cx="1357.5" cy="100" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1357.5" y="104" text-anchor="middle" font-size="12">T1185</text>
+<ellipse cx="1357.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1357.5" y="166" text-anchor="middle" font-size="12">T1557</text>
+<ellipse cx="1357.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1357.5" y="228" text-anchor="middle" font-size="12">T1005</text>
+<line x1="1441" y1="20" x2="1441" y2="782" stroke="black" stroke-dasharray="4,4"/>
+<rect x="1446" y="24" width="145" height="40" fill="white" stroke="black"/>
+<text x="1516.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0011</text>
+<text x="1516.5" y="56" text-anchor="middle" font-size="11">Командование и контроль</text>
+<ellipse cx="1516.5" cy="100" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1516.5" y="104" text-anchor="middle" font-size="12">T1090.001</text>
+<line x1="1600" y1="20" x2="1600" y2="782" stroke="black" stroke-dasharray="4,4"/>
+<rect x="1605" y="24" width="145" height="40" fill="white" stroke="black"/>
+<text x="1675.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0040</text>
+<text x="1675.5" y="56" text-anchor="middle" font-size="11">Воздействие</text>
+<ellipse cx="1675.5" cy="100" rx="46" ry="18" fill="#e8e8e8" stroke="black" stroke-width="2"/>
+<text x="1675.5" y="104" text-anchor="middle" font-size="12">T1499</text>
+<ellipse cx="1675.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1675.5" y="166" text-anchor="middle" font-size="12">T1499.003</text>
+<ellipse cx="1675.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1675.5" y="228" text-anchor="middle" font-size="12">T1499.001</text>
+<ellipse cx="1675.5" cy="286" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1675.5" y="290" text-anchor="middle" font-size="12">T1498.001</text>
+<ellipse cx="1675.5" cy="348" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1675.5" y="352" text-anchor="middle" font-size="12">T1498.002</text>
+<ellipse cx="1675.5" cy="410" rx="46" ry="18" fill="white" stroke="black"/>
+<text x="1675.5" y="414" text-anchor="middle" font-size="12">T1499.002</text>
+<line x1="608.5" y1="162" x2="514.5" y2="162" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="608.5" y1="100" x2="1150.5" y2="100" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="608.5" y1="162" x2="514.5" y2="100" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="1244.5" y1="100" x2="1150.5" y2="100" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="1244.5" y1="100" x2="514.5" y2="162" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="608.5" y1="162" x2="1627.5" y2="100" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="1244.5" y1="100" x2="832.5" y2="100" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="1244.5" y1="100" x2="514.5" y2="100" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="131.5" y1="100" x2="196.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="131.5" y1="162" x2="196.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="131.5" y1="224" x2="196.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="290.5" y1="100" x2="355.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="290.5" y1="162" x2="355.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="290.5" y1="224" x2="355.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="290.5" y1="286" x2="355.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="290.5" y1="348" x2="355.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="290.5" y1="410" x2="355.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="290.5" y1="472" x2="355.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="449.5" y1="100" x2="514.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="449.5" y1="162" x2="514.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="449.5" y1="224" x2="514.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="449.5" y1="286" x2="514.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="449.5" y1="348" x2="514.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="608.5" y1="224" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="608.5" y1="286" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="608.5" y1="348" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="608.5" y1="410" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="608.5" y1="472" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="608.5" y1="534" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="608.5" y1="596" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="608.5" y1="658" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="608.5" y1="720" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="767.5" y1="100" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="767.5" y1="162" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="767.5" y1="224" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="767.5" y1="286" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="767.5" y1="348" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="767.5" y1="410" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="767.5" y1="472" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="767.5" y1="534" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="767.5" y1="596" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="926.5" y1="162" x2="991.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="926.5" y1="224" x2="991.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="926.5" y1="286" x2="991.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1085.5" y1="100" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1085.5" y1="162" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1085.5" y1="224" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1085.5" y1="286" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1085.5" y1="348" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1085.5" y1="410" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1085.5" y1="472" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1085.5" y1="534" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1085.5" y1="596" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1244.5" y1="162" x2="1309.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1244.5" y1="224" x2="1309.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1244.5" y1="286" x2="1309.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1244.5" y1="348" x2="1309.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1403.5" y1="100" x2="1468.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1403.5" y1="162" x2="1468.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1403.5" y1="224" x2="1468.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="1562.5" y1="100" x2="1627.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
+<line x1="20" y1="802" x2="60" y2="802" stroke="black" stroke-width="1.6"/>
+<text x="66" y="806" font-size="12">переход цепочки сценария</text>
+<line x1="240" y1="802" x2="280" y2="802" stroke="#999" stroke-width="0.7"/>
+<text x="286" y="806" font-size="12">модельный переход (тактика + достижимость)</text>
+<ellipse cx="650" cy="802" rx="40" ry="14" fill="#e8e8e8" stroke="black" stroke-width="2"/>
+<text x="700" y="806" font-size="12">техника расчётных цепочек S1–S4</text>
+<text x="20" y="832" font-size="12">Групп сценариев: 11. Состав техник по связкам базы знаний для 70 CVE ДС-2.</text>
+</svg>

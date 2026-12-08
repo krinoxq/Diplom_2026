@@ -19,9 +19,10 @@ SRC = BASE / "Полыга К.Ю. ВКР 12.10.26.docx"
 DST = BASE / "Полыга К.Ю. ВКР 08.12.26.docx"
 DRAFT = BASE / "draft"
 FIGURES = {
-    "2.1": BASE / "figures" / "stand-scheme.png",
-    "2.2": BASE / "figures" / "threat-tree.png",
-    "2.5": BASE / "figures" / "attack-graph.png",
+    "2.1": [BASE / "figures" / "stand-scheme.png"],
+    "2.2": [BASE / "figures" / "threat-tree.png"],
+    "2.5": [BASE / "figures" / "attack-graph.png",
+            BASE / "figures" / "scenario-set.png"],
 }
 CHAPTER_TITLE = ("2 Создание информационного обеспечения, необходимого и "
                  "достаточного для проактивного риск-анализа инфраструктуры "
@@ -114,7 +115,8 @@ def build_subsection(doc, anchor, path):
         if m:
             body = m.group(1)
             name = re.split(r"\s+[–-]\s+", body, maxsplit=1)[0]
-            img = FIGURES.get(key)
+            imgs = FIGURES.get(key) or []
+            img = imgs.pop(0) if imgs else None
             if img and img.exists():
                 p = add_par(doc, anchor)
                 p.alignment = WD_ALIGN_PARAGRAPH.CENTER
