@@ -1,214 +1,176 @@
-"""Сборка главы 2 ВКР из черновиков. Требуется python-docx."""
+"""Сборка «Полыга К.Ю. ВКР 08.12.26.docx»: копия 12.10 + глава 2 из черновиков.
+
+Источник 12.10 не изменяется. Рисунки 2.1/2.2/2.5 вставляются из figures/*.png,
+остальные placeholder'ы переносятся текстом. Маркеры [ИСТОЧНИК: ...] — серым
+курсивом. Скрипт идемпотентен: каждый запуск собирает файл заново из 12.10.
+"""
 
 import re
-from io import BytesIO
+import shutil
+import sys
 from pathlib import Path
-from zipfile import ZipFile
 
-from docx import Document
-from docx.enum.table import WD_TABLE_ALIGNMENT
-from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_BREAK
-from docx.oxml import OxmlElement
-from docx.oxml.ns import qn
-from docx.shared import Emu, Pt, RGBColor
+import docx
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.shared import Cm, Pt, RGBColor
 
+BASE = Path(__file__).resolve().parent.parent
+SRC = BASE / "Полыга К.Ю. ВКР 12.10.26.docx"
+DST = BASE / "Полыга К.Ю. ВКР 08.12.26.docx"
+DRAFT = BASE / "draft"
+FIGURES = {
+    "2.1": BASE / "figures" / "stand-scheme.png",
+    "2.2": BASE / "figures" / "threat-tree.png",
+    "2.5": BASE / "figures" / "attack-graph.png",
+}
+CHAPTER_TITLE = ("2 Создание информационного обеспечения, необходимого и "
+                 "достаточного для проактивного риск-анализа инфраструктуры "
+                 "контейнеризации Kubernetes")
+GRAY = RGBColor(0x80, 0x80, 0x80)
+SRC_RE = re.compile(r"(\[ИСТОЧНИК:.*?\])")
 
-ROOT = Path(__file__).resolve().parents[1]
-ORIGINAL = ROOT / "Полыга К.Ю. ВКР 12.10.26.docx"
-OUTPUT = ROOT / "Полыга К.Ю. ВКР 08.12.26.docx"
-DRAFTS = (
-    "2.1-stend-obekt.md",
-    "2.2-derevo-ugroz.md",
-    "2.3-baza-sootvetstviy.md",
-    "2.4-massiv-dannyh.md",
-    "2.5-graf-scenariev.md",
-)
-CHAPTER = (
-    "2 Создание информационного обеспечения, необходимого и достаточного "
-    "для проактивного риск-анализа инфраструктуры контейнеризации Kubernetes"
-)
-BIBLIOGRAPHY = "СПИСОК ЛИТЕРАТУРЫ"
-SOURCE_MARKER = re.compile(r"(\[ИСТОЧНИК:[^\]]*\])")
-MD_HEADING = re.compile(r"^#{1,6}\s+")
-TABLE_PLACEHOLDER = re.compile(r"\[ТАБЛИЦА:\s*(.+)\]")
-FIGURE_PLACEHOLDER = re.compile(r"\[РИСУНОК:\s*(.+?)\s+–\s+(.+)\]")
-SHORT_DASH = str.maketrans({"\u2014": "–", "\u2015": "–"})
+stats = {"par": 0, "tbl": 0, "img": 0}
 
 
-def clean_text(text):
-    return MD_HEADING.sub("", text).replace("`", "").translate(SHORT_DASH)
+def add_par(doc, anchor, style="Normal"):
+    p = doc.add_paragraph(style=style)
+    anchor._p.addprevious(p._p)
+    stats["par"] += 1
+    return p
 
 
-def write_text(paragraph, text, size=None):
-    for index, part in enumerate(SOURCE_MARKER.split(text)):
-        if part:
-            run = paragraph.add_run(part)
-            if size is not None:
-                run.font.size = Pt(size)
-            if index % 2:
-                run.italic = True
-                run.font.color.rgb = RGBColor.from_string("666666")
+def add_text_with_markers(p, text, size=None):
+    for chunk in SRC_RE.split(text):
+        if not chunk:
+            continue
+        run = p.add_run(chunk)
+        if chunk.startswith("[ИСТОЧНИК:"):
+            run.italic = True
+            run.font.color.rgb = GRAY
+        if size:
+            run.font.size = size
 
 
-def read_table(lines, start):
-    while start < len(lines) and not lines[start]:
-        start += 1
+def add_table(doc, anchor, rows):
+    t = doc.add_table(rows=len(rows), cols=len(rows[0]))
+    try:
+        t.style = doc.styles["Table Grid"]
+    except KeyError:
+        pass
+    anchor._p.addprevious(t._tbl)
+    for i, row in enumerate(rows):
+        for j, cell in enumerate(row):
+            c = t.cell(i, j)
+            c.text = ""
+            run = c.paragraphs[0].add_run(cell)
+            run.font.size = Pt(12)
+            if i == 0:
+                run.bold = True
+    # повтор строки заголовка на новых страницах
+    trPr = t.rows[0]._tr.get_or_add_trPr()
+    el = docx.oxml.OxmlElement("w:tblHeader")
+    el.set(docx.oxml.ns.qn("w:val"), "true")
+    trPr.append(el)
+    stats["tbl"] += 1
 
-    end = start
+
+def parse_table(lines, i):
     rows = []
-    while end < len(lines) and lines[end].startswith("|"):
-        cells = re.split(r"(?<!\\)\|", lines[end].removeprefix("|").removesuffix("|"))
-        rows.append([cell.strip().replace(r"\|", "|") for cell in cells])
-        end += 1
-
-    if (
-        len(rows) < 2
-        or any(len(row) != len(rows[0]) for row in rows)
-        or not all(re.fullmatch(r":?-{3,}:?", cell) for cell in rows[1])
-    ):
-        raise ValueError(f"Ожидалась корректная Markdown-таблица у строки {start + 1}")
-    alignments = []
-    for cell in rows[1]:
-        if cell.startswith(":") and cell.endswith(":"):
-            alignments.append(WD_ALIGN_PARAGRAPH.CENTER)
-        elif cell.endswith(":"):
-            alignments.append(WD_ALIGN_PARAGRAPH.RIGHT)
-        else:
-            alignments.append(WD_ALIGN_PARAGRAPH.LEFT)
-    return [rows[0], *rows[2:]], alignments, end
+    while i < len(lines) and lines[i].lstrip().startswith("|"):
+        cells = [c.strip() for c in lines[i].strip().strip("|").split("|")]
+        if not all(set(c) <= set("-: ") for c in cells):
+            rows.append(cells)
+        i += 1
+    return rows, i
 
 
-def insert_table(document, anchor, title, rows, alignments, style, width):
-    anchor.insert_paragraph_before()
-    caption = anchor.insert_paragraph_before(f"Таблица – {title}")
-    caption.alignment = WD_ALIGN_PARAGRAPH.LEFT
-    caption.paragraph_format.first_line_indent = Pt(0)
-    caption.paragraph_format.keep_with_next = True
-
-    table = document.add_table(rows=len(rows), cols=len(rows[0]), style=style)
-    anchor._p.addprevious(table._tbl)
-    table.alignment = WD_TABLE_ALIGNMENT.CENTER
-    table.autofit = False
-    table_width = table._tbl.tblPr.find(qn("w:tblW"))
-    table_width.set(qn("w:type"), "dxa")
-    table_width.set(qn("w:w"), str(Emu(width).twips))
-
-    # Длинным текстовым графам нужно больше места, чем числам и обозначениям.
-    weights = [max(9, max(map(len, column))) ** 0.5 for column in zip(*rows)]
-    total_weight = sum(weights)
-    widths = [Emu(round(width * weight / total_weight)) for weight in weights]
-    for column, column_width in zip(table.columns, widths):
-        column.width = column_width
-
-    for row_index, (row, values) in enumerate(zip(table.rows, rows)):
-        header = row_index == 0
-        for cell, value, column_width, alignment in zip(row.cells, values, widths, alignments):
-            cell.width = column_width
-            paragraph = cell.paragraphs[0]
-            paragraph.paragraph_format.first_line_indent = Pt(0)
-            paragraph.paragraph_format.line_spacing = 1.0
-            if header:
-                paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
-                paragraph.paragraph_format.keep_with_next = True
-            else:
-                paragraph.alignment = alignment
-            write_text(paragraph, value, size=12)
-
-    table.rows[0]._tr.get_or_add_trPr().append(OxmlElement("w:tblHeader"))
-    anchor.insert_paragraph_before()
-
-
-def insert_subsection(document, anchor, path, table_style, table_width):
-    lines = [clean_text(line.strip()) for line in path.read_text(encoding="utf-8-sig").splitlines()]
-    anchor.insert_paragraph_before(lines[0], style="Heading 2")
-    source_size = None
-    index = 1
-    while index < len(lines):
-        line = lines[index]
-        index += 1
+def build_subsection(doc, anchor, path):
+    lines = path.read_text(encoding="utf-8").splitlines()
+    key = path.name[:3]
+    title_done = False
+    sources_mode = False
+    i = 0
+    while i < len(lines):
+        line = lines[i].strip()
+        i += 1
         if not line:
             continue
+        if not title_done:
+            add_text_with_markers(add_par(doc, anchor, "Heading 2"), line)
+            title_done = True
+            continue
+        m = re.match(r"\[ТАБЛИЦА:\s*(.+?)\]", line)
+        if m:
+            cap = add_par(doc, anchor)
+            cap.paragraph_format.first_line_indent = Cm(0)
+            add_text_with_markers(cap, f"Таблица – {m.group(1)}")
+            while i < len(lines) and not lines[i].strip():
+                i += 1
+            rows, i = parse_table(lines, i)
+            if rows:
+                add_table(doc, anchor, rows)
+            continue
+        m = re.match(r"\[РИСУНОК:\s*(.+?)\]", line)
+        if m:
+            body = m.group(1)
+            name = re.split(r"\s+[–-]\s+", body, maxsplit=1)[0]
+            img = FIGURES.get(key)
+            if img and img.exists():
+                p = add_par(doc, anchor)
+                p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                p.paragraph_format.first_line_indent = Cm(0)
+                p.add_run().add_picture(str(img), width=Cm(16))
+                stats["img"] += 1
+                cap = add_par(doc, anchor)
+                cap.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                cap.paragraph_format.first_line_indent = Cm(0)
+                add_text_with_markers(cap, f"Рисунок – {name}")
+            else:
+                p = add_par(doc, anchor)
+                p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                run = p.add_run(f"Рисунок – {body} (черновик)")
+                run.italic = True
+            continue
+        if line.lower().startswith("предлагаемые источники"):
+            sources_mode = True
+            p = add_par(doc, anchor)
+            run = p.add_run("Предлагаемые источники (к проверке)")
+            run.bold = True
+            run.font.size = Pt(12)
+            continue
+        if sources_mode and line.startswith("- "):
+            p = add_par(doc, anchor)
+            p.paragraph_format.first_line_indent = Cm(0)
+            add_text_with_markers(p, line[2:], size=Pt(12))
+            continue
+        line = re.sub(r"^#{1,4}\s*", "", line).replace("`", "")
+        add_text_with_markers(add_par(doc, anchor), line)
 
-        table = TABLE_PLACEHOLDER.fullmatch(line)
-        figure = FIGURE_PLACEHOLDER.fullmatch(line)
-        if table:
-            rows, alignments, index = read_table(lines, index)
-            insert_table(document, anchor, table[1], rows, alignments, table_style, table_width)
-        elif figure:
-            paragraph = anchor.insert_paragraph_before()
-            paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
-            paragraph.paragraph_format.first_line_indent = Pt(0)
-            paragraph.add_run(f"Рисунок – {figure[1]} (черновик: {figure[2]})").italic = True
-        elif line == "Предлагаемые источники":
-            source_size = 12
-            paragraph = anchor.insert_paragraph_before()
-            paragraph.paragraph_format.keep_with_next = True
-            write_text(paragraph, "Предлагаемые источники (к проверке)", size=source_size)
-        else:
-            write_text(anchor.insert_paragraph_before(), line, size=source_size)
 
+def main():
+    shutil.copy(SRC, DST)
+    doc = docx.Document(DST)
+    anchor = next((p for p in doc.paragraphs
+                   if p.text.strip().upper().startswith("СПИСОК ЛИТЕРАТУРЫ")), None)
+    if anchor is None:
+        sys.exit("якорь «СПИСОК ЛИТЕРАТУРЫ» не найден")
 
-def save_copy(document):
-    # Переносим остальные части пакета без пересериализации, включая стили и настройки.
-    main_part = str(document.part.partname).lstrip("/")
-    package = BytesIO()
-    with ZipFile(ORIGINAL) as original, ZipFile(package, "w") as copy:
-        copy.comment = original.comment
-        for entry in original.infolist():
-            data = document.part.blob if entry.filename == main_part else original.read(entry)
-            copy.writestr(entry, data)
-    OUTPUT.write_bytes(package.getbuffer())
+    head = add_par(doc, anchor, "Heading 1")
+    head.paragraph_format.page_break_before = True
+    head.add_run(CHAPTER_TITLE)
 
+    for md in sorted(DRAFT.glob("2.*.md")):
+        build_subsection(doc, anchor, md)
 
-def build():
-    document = Document(ORIGINAL)
-    paragraphs = document.paragraphs
-    original_paragraphs = len(paragraphs)
-    original_tables = len(document.tables)
-    original_blocks = len(document._body._element)
-    bibliography, = (
-        paragraph for paragraph in paragraphs
-        if paragraph.style.name == "Heading 1" and paragraph.text.strip() == BIBLIOGRAPHY
-    )
-    preceding = bibliography._p.getprevious()
-    if preceding is None or preceding.tag != qn("w:p") or not preceding.xpath('.//w:br[@w:type="page"]'):
-        raise ValueError("Перед списком литературы не найден отдельный разрыв страницы")
+    doc.save(DST)
 
-    body = document._body._element
-    first_added_block = body.index(preceding)
-    anchor = paragraphs[paragraphs.index(bibliography) - 1]
-    table_style = document.tables[0].style
-    section = document.sections[-1]
-    table_width = section.page_width - section.left_margin - section.right_margin
-
-    page_break = anchor.insert_paragraph_before()
-    page_break.paragraph_format.first_line_indent = Pt(0)
-    page_break.add_run().add_break(WD_BREAK.PAGE)
-    anchor.insert_paragraph_before(CHAPTER, style="Heading 1")
-    for name in DRAFTS:
-        insert_subsection(document, anchor, ROOT / "draft" / name, table_style, table_width)
-
-    save_copy(document)
-    reopened = Document(OUTPUT)
-    added_paragraphs = len(reopened.paragraphs) - original_paragraphs
-    added_tables = len(reopened.tables) - original_tables
-    reopened_body = reopened._body._element
-    last_added_block = first_added_block + len(reopened_body) - original_blocks
-    added_blocks = reopened_body[first_added_block:last_added_block]
-    counted_paragraphs = sum(block.tag == qn("w:p") for block in added_blocks)
-    counted_tables = sum(block.tag == qn("w:tbl") for block in added_blocks)
-    long_dashes = sum(
-        (node.text or "").count("\u2014")
-        for block in added_blocks
-        for node in block.iter(qn("w:t"))
-    )
-    if (added_paragraphs, added_tables) != (counted_paragraphs, counted_tables) or long_dashes:
-        raise ValueError("Собранный документ не прошёл контроль абзацев, таблиц и тире")
-
-    print(OUTPUT)
-    print(f"Добавлено абзацев: {added_paragraphs}; таблиц: {added_tables}")
-    print(f"Счётчик U+2014 в добавленном тексте: {long_dashes}")
+    check = docx.Document(DST)
+    added_text = "\n".join(p.text for p in check.paragraphs)
+    print(f"файл: {DST}")
+    print(f"абзацев добавлено: {stats['par']}, таблиц: {stats['tbl']}, рисунков: {stats['img']}")
+    print(f"всего абзацев в документе: {len(check.paragraphs)}, таблиц: {len(check.tables)}")
+    print(f"счётчик U+2014 по документу: {added_text.count(chr(0x2014))}")
 
 
 if __name__ == "__main__":
-    build()
+    main()

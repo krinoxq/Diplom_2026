@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1110" viewBox="0 0 1800 1110"
+     role="img" aria-labelledby="graph-title graph-description" xml:lang="ru">
+  <title id="graph-title">Граф сценариев атак на компоненты кластера</title>
+  <desc id="graph-description">Ориентированный граф из 12 узлов и 11 рёбер по ДС-2. Серым выделены исходные состояния, двойной рамкой — секреты etcd. Пустые наконечники обозначают зависимости и последствия, пунктир — условное расширение с ingress-nginx. Под графом перечислены пути S1–S4.</desc>
+  <defs>
+    <marker id="action" viewBox="0 0 11 10" markerWidth="11" markerHeight="10"
+            refX="10.5" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10.5 5 L 0 10 Z" fill="#171717"/>
+    </marker>
+    <marker id="dependency" viewBox="0 0 12 12" markerWidth="12" markerHeight="12"
+            refX="11.5" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 1 1 L 10.5 6 L 1 11 Z" fill="#fff" stroke="#171717" stroke-width="1.3"/>
+    </marker>
+    <style>
+      text { font-family: Arial, "Liberation Sans", sans-serif; fill: #171717; }
+      .layer { font-size: 19px; font-weight: 700; text-anchor: middle; }
+      .subtitle { font-size: 17px; font-weight: 400; }
+      .guide { fill: none; stroke: #b6b6b6; stroke-width: 1.2; }
+      .box { fill: #fff; stroke: #171717; stroke-width: 1.7; }
+      .initial { fill: #e5e5e5; }
+      .terminal { stroke-width: 2.5; }
+      .inner { fill: none; stroke: #171717; stroke-width: 1.4; }
+      .component { font-size: 19px; font-weight: 700; text-anchor: middle; }
+      .asset { font-size: 17px; text-anchor: middle; }
+      .edge { fill: none; stroke: #171717; stroke-width: 1.9; marker-end: url(#action); }
+      .dependency { marker-end: url(#dependency); }
+      .conditional { stroke-dasharray: 8 6; }
+      .technique { font-size: 17px; font-weight: 700; text-anchor: middle; }
+      .adjacent { text-anchor: start; }
+      .scenario { font-size: 16px; font-weight: 700; text-anchor: middle; }
+      .legend { font-size: 17px; }
+      .paths { font-size: 18px; }
+      .path-id { font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect width="1800" height="1110" fill="#fff"/>
+
+  <g aria-label="Слои компонентов">
+    <path class="guide" d="M 35 108 H 245 M 310 108 H 534 M 623 108 H 877 M 968 108 H 1197 M 1246 108 H 1480 M 1561 108 H 1765"/>
+    <text class="layer" x="140" y="72">Точки входа</text>
+    <text class="layer" x="422" y="72">Рабочие нагрузки</text>
+    <text class="layer" x="750" y="72">Узел / kubelet</text>
+    <text class="layer" x="1082.5" y="59">Среда исполнения<tspan class="subtitle" x="1082.5" dy="25">containerd / runc</tspan></text>
+    <text class="layer" x="1363" y="59">Плоскость управления<tspan class="subtitle" x="1363" dy="25">Сервер API</tspan></text>
+    <text class="layer" x="1663" y="72">Хранилище etcd</text>
+  </g>
+
+  <g aria-label="Переходы между состояниями">
+    <g id="E01" data-from="N01" data-to="N02">
+      <path class="edge conditional" d="M 245 190 H 310"/>
+      <text class="technique" x="277.5" y="177">T1210</text>
+    </g>
+    <g id="E02" data-from="N02" data-to="N03">
+      <path class="edge conditional" d="M 534 190 H 932 V 242 H 968"/>
+      <text class="technique" x="719" y="177">T1611</text>
+    </g>
+    <g id="E03" data-from="N03" data-to="N06">
+      <path class="edge dependency" d="M 1082.5 315 V 408 H 750 V 456"/>
+      <text class="technique" x="964" y="395">T1611</text>
+    </g>
+    <g id="E04" data-from="N04" data-to="N06">
+      <path class="edge" d="M 245 509 H 623"/>
+      <text class="technique" x="434" y="496">T1611</text>
+    </g>
+    <g id="E05" data-from="N05" data-to="N07">
+      <path class="edge" d="M 750 804 V 736"/>
+      <text class="technique adjacent" x="765" y="776">T1210</text>
+    </g>
+    <g id="E06" data-from="N06" data-to="N07">
+      <path class="edge dependency" d="M 750 562 V 630"/>
+      <text class="technique adjacent" x="765" y="602">T1068</text>
+    </g>
+    <g id="E07" data-from="N07" data-to="N08">
+      <path class="edge" d="M 877 683 H 1246"/>
+      <text class="technique" x="1061.5" y="670">T1210</text>
+    </g>
+    <g id="E08" data-from="N08" data-to="N09">
+      <path class="edge dependency" d="M 1363 630 V 562"/>
+      <text class="technique adjacent" x="1378" y="602">T1068</text>
+    </g>
+    <g id="E09" data-from="N08" data-to="N10">
+      <path class="edge dependency" d="M 1480 683 H 1561"/>
+      <text class="technique" x="1520.5" y="670">T1552</text>
+    </g>
+    <g id="E10" data-from="N06" data-to="N11">
+      <path class="edge dependency" d="M 623 540 H 576 V 805 H 534"/>
+      <text class="technique" x="542" y="688">T1499</text>
+    </g>
+    <g id="E11" data-from="N12" data-to="N03">
+      <path class="edge" d="M 245 335 H 916 V 280 H 968"/>
+      <text class="technique" x="602" y="322">T1611</text>
+    </g>
+  </g>
+
+  <g aria-label="Состояния компонентов и активов">
+    <g id="N01">
+      <rect class="box initial" x="35" y="143" width="210" height="94"/>
+      <text class="component" x="140" y="175">N01 · ingress-nginx</text>
+      <text class="asset" x="140" y="202">Публичный ingress</text>
+    </g>
+    <g id="N02">
+      <rect class="box" x="310" y="143" width="224" height="94"/>
+      <text class="component" x="422" y="172">N02 · ingress-nginx</text>
+      <text class="asset" x="422" y="197">Риск исполнения кода<tspan x="422" dy="20">в контроллере</tspan></text>
+    </g>
+    <g id="N03">
+      <rect class="box" x="968" y="215" width="229" height="100"/>
+      <text class="component" x="1082.5" y="245">N03 · runc</text>
+      <text class="asset" x="1082.5" y="271">Риск нарушения<tspan x="1082.5" dy="20">изоляции контейнера</tspan></text>
+    </g>
+    <g id="N04">
+      <rect class="box initial" x="35" y="456" width="210" height="106"/>
+      <text class="component" x="140" y="487">N04 · legacy-batch</text>
+      <text class="asset" x="140" y="513">Компрометация при<tspan x="140" dy="20">ослабленной изоляции</tspan></text>
+    </g>
+    <g id="N05">
+      <rect class="box initial" x="623" y="804" width="254" height="106"/>
+      <text class="component" x="750" y="836">N05 · kubelet</text>
+      <text class="asset" x="750" y="862">Недостатки аутентификации<tspan x="750" dy="20">и авторизации</tspan></text>
+    </g>
+    <g id="N06">
+      <rect class="box" x="623" y="456" width="254" height="106"/>
+      <text class="component" x="750" y="487">N06 · minikube</text>
+      <text class="asset" x="750" y="513">Целостность узла<tspan x="750" dy="20">под риском</tspan></text>
+    </g>
+    <g id="N07">
+      <rect class="box" x="623" y="630" width="254" height="106"/>
+      <text class="component" x="750" y="661">N07 · kubelet</text>
+      <text class="asset" x="750" y="687">Целостность управления<tspan x="750" dy="20">контейнерами под риском</tspan></text>
+    </g>
+    <g id="N08">
+      <rect class="box" x="1246" y="630" width="234" height="106"/>
+      <text class="component" x="1363" y="661">N08 · kube-apiserver</text>
+      <text class="asset" x="1363" y="687">Контроль запросов<tspan x="1363" dy="20">к серверу API под риском</tspan></text>
+    </g>
+    <g id="N09">
+      <rect class="box terminal" x="1220" y="456" width="286" height="106"/>
+      <text class="component" x="1363" y="483">N09 · Плоскость управления</text>
+      <text class="asset" x="1363" y="509">Целостность управления<tspan x="1363" dy="20">объектами Kubernetes</tspan></text>
+      <text class="scenario" x="1363" y="550">S1</text>
+    </g>
+    <g id="N10">
+      <rect class="box terminal" x="1561" y="630" width="204" height="106"/>
+      <rect class="inner" x="1567" y="636" width="192" height="94"/>
+      <text class="component" x="1663" y="657">N10 · etcd</text>
+      <text class="asset" x="1663" y="682">Конфиденциальность<tspan x="1663" dy="19">секретов</tspan></text>
+      <text class="scenario" x="1663" y="721">S3</text>
+    </g>
+    <g id="N11">
+      <rect class="box terminal" x="310" y="752" width="224" height="106"/>
+      <text class="component" x="422" y="779">N11 · portal</text>
+      <text class="asset" x="422" y="805">Доступность web-frontend<tspan x="422" dy="20">и portal-db</tspan></text>
+      <text class="scenario" x="422" y="846">S2, S4</text>
+    </g>
+    <g id="N12">
+      <rect class="box initial" x="35" y="279" width="210" height="112"/>
+      <text class="component" x="140" y="307">N12 · web-frontend</text>
+      <text class="asset" x="140" y="331">Компрометация<tspan x="140" dy="19">контейнерного</tspan><tspan x="140" dy="19">приложения</tspan></text>
+    </g>
+  </g>
+
+  <path class="guide" d="M 35 942 H 1765"/>
+  <g class="legend" aria-label="Условные обозначения">
+    <rect class="box initial" x="35" y="961" width="29" height="18"/>
+    <text x="75" y="976">Исходное состояние</text>
+    <rect class="box terminal" x="290" y="961" width="29" height="18"/>
+    <text x="330" y="976">Конечное состояние пути</text>
+    <rect class="box terminal" x="570" y="961" width="29" height="18"/>
+    <rect class="inner" x="574" y="965" width="21" height="10"/>
+    <text x="610" y="976">Защищаемый актив etcd</text>
+    <path class="edge" d="M 830 970 H 871"/>
+    <text x="883" y="976">Действие</text>
+    <path class="edge dependency" d="M 1010 970 H 1051"/>
+    <text x="1063" y="976">Зависимость или следствие</text>
+    <path class="edge conditional" d="M 1324 970 H 1365"/>
+    <text x="1377" y="976">Условная ветвь ingress-nginx</text>
+  </g>
+  <g class="paths" aria-label="Пути сценариев S1–S4">
+    <text x="35" y="1024" data-path="N04 N06 N07 N08 N09"><tspan class="path-id">S1</tspan><tspan dx="12">N04 → N06 → N07 → N08 → N09</tspan></text>
+    <text x="35" y="1060" data-path="N04 N06 N11"><tspan class="path-id">S2</tspan><tspan dx="12">N04 → N06 → N11</tspan></text>
+    <text x="623" y="1024" data-path="N04 N06 N07 N08 N10"><tspan class="path-id">S3</tspan><tspan dx="12">N04 → N06 → N07 → N08 → N10</tspan></text>
+    <text x="623" y="1060" data-path="N12 N03 N06 N11"><tspan class="path-id">S4</tspan><tspan dx="12">N12 → N03 → N06 → N11</tspan></text>
+  </g>
+</svg>
