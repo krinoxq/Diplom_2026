@@ -1,242 +1,355 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1750" height="872" font-family="Times New Roman" font-size="13">
-<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="black"/></marker><marker id="arg" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#999"/></marker></defs>
-<rect width="1750" height="872" fill="white"/>
-<line x1="10" y1="20" x2="10" y2="782" stroke="black" stroke-dasharray="4,4"/>
-<rect x="15" y="24" width="145" height="40" fill="white" stroke="black"/>
-<text x="85.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0043</text>
-<text x="85.5" y="56" text-anchor="middle" font-size="11">Разведка</text>
-<ellipse cx="85.5" cy="100" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="85.5" y="104" text-anchor="middle" font-size="12">T1590</text>
-<ellipse cx="85.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="85.5" y="166" text-anchor="middle" font-size="12">T1592</text>
-<ellipse cx="85.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="85.5" y="228" text-anchor="middle" font-size="12">T1595</text>
-<line x1="169" y1="20" x2="169" y2="782" stroke="black" stroke-dasharray="4,4"/>
-<rect x="174" y="24" width="145" height="40" fill="white" stroke="black"/>
-<text x="244.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0002</text>
-<text x="244.5" y="56" text-anchor="middle" font-size="11">Выполнение</text>
-<ellipse cx="244.5" cy="100" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="244.5" y="104" text-anchor="middle" font-size="12">T1574.006</text>
-<ellipse cx="244.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="244.5" y="166" text-anchor="middle" font-size="12">T1574.007</text>
-<ellipse cx="244.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="244.5" y="228" text-anchor="middle" font-size="12">T1574.010</text>
-<ellipse cx="244.5" cy="286" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="244.5" y="290" text-anchor="middle" font-size="12">T1574.011</text>
-<ellipse cx="244.5" cy="348" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="244.5" y="352" text-anchor="middle" font-size="12">T1574.005</text>
-<ellipse cx="244.5" cy="410" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="244.5" y="414" text-anchor="middle" font-size="12">T1574.008</text>
-<ellipse cx="244.5" cy="472" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="244.5" y="476" text-anchor="middle" font-size="12">T1574.002</text>
-<line x1="328" y1="20" x2="328" y2="782" stroke="black" stroke-dasharray="4,4"/>
-<rect x="333" y="24" width="145" height="40" fill="white" stroke="black"/>
-<text x="403.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0003</text>
-<text x="403.5" y="56" text-anchor="middle" font-size="11">Закрепление</text>
-<ellipse cx="403.5" cy="100" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="403.5" y="104" text-anchor="middle" font-size="12">T1505.005</text>
-<ellipse cx="403.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="403.5" y="166" text-anchor="middle" font-size="12">T1542.003</text>
-<ellipse cx="403.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="403.5" y="228" text-anchor="middle" font-size="12">T1542.002</text>
-<ellipse cx="403.5" cy="286" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="403.5" y="290" text-anchor="middle" font-size="12">T1505.003</text>
-<ellipse cx="403.5" cy="348" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="403.5" y="352" text-anchor="middle" font-size="12">T1554</text>
-<line x1="487" y1="20" x2="487" y2="782" stroke="black" stroke-dasharray="4,4"/>
-<rect x="492" y="24" width="145" height="40" fill="white" stroke="black"/>
-<text x="562.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0004</text>
-<text x="562.5" y="56" text-anchor="middle" font-size="11">Повышение привилегий</text>
-<ellipse cx="562.5" cy="100" rx="46" ry="18" fill="#e8e8e8" stroke="black" stroke-width="2"/>
-<text x="562.5" y="104" text-anchor="middle" font-size="12">T1068</text>
-<ellipse cx="562.5" cy="162" rx="46" ry="18" fill="#e8e8e8" stroke="black" stroke-width="2"/>
-<text x="562.5" y="166" text-anchor="middle" font-size="12">T1611</text>
-<ellipse cx="562.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="562.5" y="228" text-anchor="middle" font-size="12">T1548</text>
-<ellipse cx="562.5" cy="286" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="562.5" y="290" text-anchor="middle" font-size="12">T1543.001</text>
-<ellipse cx="562.5" cy="348" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="562.5" y="352" text-anchor="middle" font-size="12">T1543.003</text>
-<ellipse cx="562.5" cy="410" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="562.5" y="414" text-anchor="middle" font-size="12">T1546.004</text>
-<ellipse cx="562.5" cy="472" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="562.5" y="476" text-anchor="middle" font-size="12">T1543.004</text>
-<ellipse cx="562.5" cy="534" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="562.5" y="538" text-anchor="middle" font-size="12">T1037</text>
-<ellipse cx="562.5" cy="596" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="562.5" y="600" text-anchor="middle" font-size="12">T1547</text>
-<ellipse cx="562.5" cy="658" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="562.5" y="662" text-anchor="middle" font-size="12">T1546.016</text>
-<ellipse cx="562.5" cy="720" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="562.5" y="724" text-anchor="middle" font-size="12">T1547.006</text>
-<line x1="646" y1="20" x2="646" y2="782" stroke="black" stroke-dasharray="4,4"/>
-<rect x="651" y="24" width="145" height="40" fill="white" stroke="black"/>
-<text x="721.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0005</text>
-<text x="721.5" y="56" text-anchor="middle" font-size="11">Защита от обнаружения</text>
-<ellipse cx="721.5" cy="100" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="721.5" y="104" text-anchor="middle" font-size="12">T1562.003</text>
-<ellipse cx="721.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="721.5" y="166" text-anchor="middle" font-size="12">T1036.001</text>
-<ellipse cx="721.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="721.5" y="228" text-anchor="middle" font-size="12">T1027</text>
-<ellipse cx="721.5" cy="286" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="721.5" y="290" text-anchor="middle" font-size="12">T1027.009</text>
-<ellipse cx="721.5" cy="348" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="721.5" y="352" text-anchor="middle" font-size="12">T1014</text>
-<ellipse cx="721.5" cy="410" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="721.5" y="414" text-anchor="middle" font-size="12">T1562.002</text>
-<ellipse cx="721.5" cy="472" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="721.5" y="476" text-anchor="middle" font-size="12">T1562.009</text>
-<ellipse cx="721.5" cy="534" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="721.5" y="538" text-anchor="middle" font-size="12">T1562.004</text>
-<ellipse cx="721.5" cy="596" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="721.5" y="600" text-anchor="middle" font-size="12">T1562.008</text>
-<line x1="805" y1="20" x2="805" y2="782" stroke="black" stroke-dasharray="4,4"/>
-<rect x="810" y="24" width="145" height="40" fill="white" stroke="black"/>
-<text x="880.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0006</text>
-<text x="880.5" y="56" text-anchor="middle" font-size="11">Доступ к учётным данным</text>
-<ellipse cx="880.5" cy="100" rx="46" ry="18" fill="#e8e8e8" stroke="black" stroke-width="2"/>
-<text x="880.5" y="104" text-anchor="middle" font-size="12">T1552</text>
-<ellipse cx="880.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="880.5" y="166" text-anchor="middle" font-size="12">T1539</text>
-<ellipse cx="880.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="880.5" y="228" text-anchor="middle" font-size="12">T1111</text>
-<ellipse cx="880.5" cy="286" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="880.5" y="290" text-anchor="middle" font-size="12">T1552.004</text>
-<line x1="964" y1="20" x2="964" y2="782" stroke="black" stroke-dasharray="4,4"/>
-<rect x="969" y="24" width="145" height="40" fill="white" stroke="black"/>
-<text x="1039.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0007</text>
-<text x="1039.5" y="56" text-anchor="middle" font-size="11">Исследование</text>
-<ellipse cx="1039.5" cy="100" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1039.5" y="104" text-anchor="middle" font-size="12">T1083</text>
-<ellipse cx="1039.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1039.5" y="166" text-anchor="middle" font-size="12">T1040</text>
-<ellipse cx="1039.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1039.5" y="228" text-anchor="middle" font-size="12">T1046</text>
-<ellipse cx="1039.5" cy="286" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1039.5" y="290" text-anchor="middle" font-size="12">T1124</text>
-<ellipse cx="1039.5" cy="348" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1039.5" y="352" text-anchor="middle" font-size="12">T1069</text>
-<ellipse cx="1039.5" cy="410" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1039.5" y="414" text-anchor="middle" font-size="12">T1082</text>
-<ellipse cx="1039.5" cy="472" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1039.5" y="476" text-anchor="middle" font-size="12">T1087</text>
-<ellipse cx="1039.5" cy="534" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1039.5" y="538" text-anchor="middle" font-size="12">T1615</text>
-<ellipse cx="1039.5" cy="596" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1039.5" y="600" text-anchor="middle" font-size="12">T1057</text>
-<line x1="1123" y1="20" x2="1123" y2="782" stroke="black" stroke-dasharray="4,4"/>
-<rect x="1128" y="24" width="145" height="40" fill="white" stroke="black"/>
-<text x="1198.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0008</text>
-<text x="1198.5" y="56" text-anchor="middle" font-size="11">Перемещение внутри сети</text>
-<ellipse cx="1198.5" cy="100" rx="46" ry="18" fill="#e8e8e8" stroke="black" stroke-width="2"/>
-<text x="1198.5" y="104" text-anchor="middle" font-size="12">T1210</text>
-<ellipse cx="1198.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1198.5" y="166" text-anchor="middle" font-size="12">T1080</text>
-<ellipse cx="1198.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1198.5" y="228" text-anchor="middle" font-size="12">T1550.004</text>
-<ellipse cx="1198.5" cy="286" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1198.5" y="290" text-anchor="middle" font-size="12">T1550.001</text>
-<ellipse cx="1198.5" cy="348" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1198.5" y="352" text-anchor="middle" font-size="12">T1563</text>
-<line x1="1282" y1="20" x2="1282" y2="782" stroke="black" stroke-dasharray="4,4"/>
-<rect x="1287" y="24" width="145" height="40" fill="white" stroke="black"/>
-<text x="1357.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0009</text>
-<text x="1357.5" y="56" text-anchor="middle" font-size="11">Сбор данных</text>
-<ellipse cx="1357.5" cy="100" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1357.5" y="104" text-anchor="middle" font-size="12">T1185</text>
-<ellipse cx="1357.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1357.5" y="166" text-anchor="middle" font-size="12">T1557</text>
-<ellipse cx="1357.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1357.5" y="228" text-anchor="middle" font-size="12">T1005</text>
-<line x1="1441" y1="20" x2="1441" y2="782" stroke="black" stroke-dasharray="4,4"/>
-<rect x="1446" y="24" width="145" height="40" fill="white" stroke="black"/>
-<text x="1516.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0011</text>
-<text x="1516.5" y="56" text-anchor="middle" font-size="11">Командование и контроль</text>
-<ellipse cx="1516.5" cy="100" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1516.5" y="104" text-anchor="middle" font-size="12">T1090.001</text>
-<line x1="1600" y1="20" x2="1600" y2="782" stroke="black" stroke-dasharray="4,4"/>
-<rect x="1605" y="24" width="145" height="40" fill="white" stroke="black"/>
-<text x="1675.5" y="41" text-anchor="middle" font-size="12" font-weight="bold">TA0040</text>
-<text x="1675.5" y="56" text-anchor="middle" font-size="11">Воздействие</text>
-<ellipse cx="1675.5" cy="100" rx="46" ry="18" fill="#e8e8e8" stroke="black" stroke-width="2"/>
-<text x="1675.5" y="104" text-anchor="middle" font-size="12">T1499</text>
-<ellipse cx="1675.5" cy="162" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1675.5" y="166" text-anchor="middle" font-size="12">T1499.003</text>
-<ellipse cx="1675.5" cy="224" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1675.5" y="228" text-anchor="middle" font-size="12">T1498.001</text>
-<ellipse cx="1675.5" cy="286" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1675.5" y="290" text-anchor="middle" font-size="12">T1499.001</text>
-<ellipse cx="1675.5" cy="348" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1675.5" y="352" text-anchor="middle" font-size="12">T1499.002</text>
-<ellipse cx="1675.5" cy="410" rx="46" ry="18" fill="white" stroke="black"/>
-<text x="1675.5" y="414" text-anchor="middle" font-size="12">T1498.002</text>
-<line x1="1244.5" y1="100" x2="832.5" y2="100" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
-<line x1="608.5" y1="100" x2="1150.5" y2="100" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
-<line x1="608.5" y1="162" x2="1627.5" y2="100" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
-<line x1="1244.5" y1="100" x2="514.5" y2="162" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
-<line x1="608.5" y1="162" x2="514.5" y2="162" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
-<line x1="1244.5" y1="100" x2="514.5" y2="100" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
-<line x1="1244.5" y1="100" x2="1150.5" y2="100" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
-<line x1="608.5" y1="162" x2="514.5" y2="100" stroke="black" stroke-width="1.6" marker-end="url(#ar)"/>
-<line x1="131.5" y1="100" x2="196.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="131.5" y1="162" x2="196.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="131.5" y1="224" x2="196.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="290.5" y1="100" x2="355.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="290.5" y1="162" x2="355.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="290.5" y1="224" x2="355.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="290.5" y1="286" x2="355.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="290.5" y1="348" x2="355.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="290.5" y1="410" x2="355.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="290.5" y1="472" x2="355.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="449.5" y1="100" x2="514.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="449.5" y1="162" x2="514.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="449.5" y1="224" x2="514.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="449.5" y1="286" x2="514.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="449.5" y1="348" x2="514.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="608.5" y1="224" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="608.5" y1="286" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="608.5" y1="348" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="608.5" y1="410" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="608.5" y1="472" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="608.5" y1="534" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="608.5" y1="596" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="608.5" y1="658" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="608.5" y1="720" x2="673.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="767.5" y1="100" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="767.5" y1="162" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="767.5" y1="224" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="767.5" y1="286" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="767.5" y1="348" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="767.5" y1="410" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="767.5" y1="472" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="767.5" y1="534" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="767.5" y1="596" x2="832.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="926.5" y1="162" x2="991.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="926.5" y1="224" x2="991.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="926.5" y1="286" x2="991.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1085.5" y1="100" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1085.5" y1="162" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1085.5" y1="224" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1085.5" y1="286" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1085.5" y1="348" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1085.5" y1="410" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1085.5" y1="472" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1085.5" y1="534" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1085.5" y1="596" x2="1150.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1244.5" y1="162" x2="1309.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1244.5" y1="224" x2="1309.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1244.5" y1="286" x2="1309.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1244.5" y1="348" x2="1309.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1403.5" y1="100" x2="1468.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1403.5" y1="162" x2="1468.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1403.5" y1="224" x2="1468.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="1562.5" y1="100" x2="1627.5" y2="100" stroke="#999" stroke-width="0.7" marker-end="url(#arg)"/>
-<line x1="20" y1="802" x2="60" y2="802" stroke="black" stroke-width="1.6"/>
-<text x="66" y="806" font-size="12">переход цепочки сценария</text>
-<line x1="240" y1="802" x2="280" y2="802" stroke="#999" stroke-width="0.7"/>
-<text x="286" y="806" font-size="12">модельный переход (тактика + достижимость)</text>
-<ellipse cx="650" cy="802" rx="40" ry="14" fill="#e8e8e8" stroke="black" stroke-width="2"/>
-<text x="700" y="806" font-size="12">техника расчётных цепочек S1–S4</text>
-<text x="20" y="832" font-size="12">Групп сценариев: 11. Состав техник по связкам базы знаний для 70 CVE ДС-2.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1000" viewBox="0 0 1920 1000">
+<title>Граф множества сценариев атак</title>
+<defs>
+<marker id="gray" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0,0 8,3.5 0,7" fill="#888"/></marker>
+<marker id="black" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0,0 10,4 0,8" fill="#111"/></marker>
+</defs>
+<style>text{font-family:"Times New Roman",serif;font-size:19px;text-anchor:middle;fill:#111}.code{font-weight:bold;font-size:17px}.header{font-size:17px}.label{text-anchor:start;font-size:19px}.model{fill:none;stroke:#888;stroke-width:.7;marker-end:url(#gray)}.chain{fill:none;stroke:#111;stroke-width:1.6;marker-end:url(#black)}.nodes{fill:#fff;stroke:#333;stroke-width:1.1}.primary{fill:#e8e8e8;stroke:#111;stroke-width:2}</style>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="28" y="22" width="148" height="73" fill="white" stroke="#333"/>
+<text x="102" y="44" class="code">TA0043</text>
+<text x="102" y="65" class="header">Разведка</text>
+<rect x="184" y="22" width="148" height="73" fill="white" stroke="#333"/>
+<line x1="180" y1="100" x2="180" y2="886" stroke="#aaa" stroke-dasharray="4 6"/>
+<text x="258" y="44" class="code">TA0001</text>
+<text x="258" y="65" class="header">Первоначальный</text>
+<text x="258" y="83" class="header">доступ</text>
+<rect x="340" y="22" width="148" height="73" fill="white" stroke="#333"/>
+<line x1="336" y1="100" x2="336" y2="886" stroke="#aaa" stroke-dasharray="4 6"/>
+<text x="414" y="44" class="code">TA0002</text>
+<text x="414" y="65" class="header">Выполнение</text>
+<rect x="496" y="22" width="148" height="73" fill="white" stroke="#333"/>
+<line x1="492" y1="100" x2="492" y2="886" stroke="#aaa" stroke-dasharray="4 6"/>
+<text x="570" y="44" class="code">TA0003</text>
+<text x="570" y="65" class="header">Закрепление</text>
+<rect x="652" y="22" width="148" height="73" fill="white" stroke="#333"/>
+<line x1="648" y1="100" x2="648" y2="886" stroke="#aaa" stroke-dasharray="4 6"/>
+<text x="726" y="44" class="code">TA0004</text>
+<text x="726" y="65" class="header">Повышение</text>
+<text x="726" y="83" class="header">привилегий</text>
+<rect x="808" y="22" width="148" height="73" fill="white" stroke="#333"/>
+<line x1="804" y1="100" x2="804" y2="886" stroke="#aaa" stroke-dasharray="4 6"/>
+<text x="882" y="44" class="code">TA0005</text>
+<text x="882" y="65" class="header">Защита от</text>
+<text x="882" y="83" class="header">обнаружения</text>
+<rect x="964" y="22" width="148" height="73" fill="white" stroke="#333"/>
+<line x1="960" y1="100" x2="960" y2="886" stroke="#aaa" stroke-dasharray="4 6"/>
+<text x="1038" y="44" class="code">TA0006</text>
+<text x="1038" y="65" class="header">Доступ к учётным</text>
+<text x="1038" y="83" class="header">данным</text>
+<rect x="1120" y="22" width="148" height="73" fill="white" stroke="#333"/>
+<line x1="1116" y1="100" x2="1116" y2="886" stroke="#aaa" stroke-dasharray="4 6"/>
+<text x="1194" y="44" class="code">TA0007</text>
+<text x="1194" y="65" class="header">Исследование</text>
+<rect x="1276" y="22" width="148" height="73" fill="white" stroke="#333"/>
+<line x1="1272" y1="100" x2="1272" y2="886" stroke="#aaa" stroke-dasharray="4 6"/>
+<text x="1350" y="44" class="code">TA0008</text>
+<text x="1350" y="65" class="header">Перемещение</text>
+<text x="1350" y="83" class="header">внутри сети</text>
+<rect x="1432" y="22" width="148" height="73" fill="white" stroke="#333"/>
+<line x1="1428" y1="100" x2="1428" y2="886" stroke="#aaa" stroke-dasharray="4 6"/>
+<text x="1506" y="44" class="code">TA0009</text>
+<text x="1506" y="65" class="header">Сбор данных</text>
+<rect x="1588" y="22" width="148" height="73" fill="white" stroke="#333"/>
+<line x1="1584" y1="100" x2="1584" y2="886" stroke="#aaa" stroke-dasharray="4 6"/>
+<text x="1662" y="44" class="code">TA0011</text>
+<text x="1662" y="65" class="header">Командование</text>
+<text x="1662" y="83" class="header">и контроль</text>
+<rect x="1744" y="22" width="148" height="73" fill="white" stroke="#333"/>
+<line x1="1740" y1="100" x2="1740" y2="886" stroke="#aaa" stroke-dasharray="4 6"/>
+<text x="1818" y="44" class="code">TA0040</text>
+<text x="1818" y="65" class="header">Воздействие</text>
+<polyline class="model" points="154,233 159,233 159,255 357,255 357,233 362,233"/>
+<polyline class="model" points="154,233 160,233 160,256 356,256 356,308 362,308"/>
+<polyline class="model" points="154,233 161,233 161,257 355,257 355,458 362,458"/>
+<polyline class="model" points="154,308 162,308 162,333 354,333 354,308 362,308"/>
+<polyline class="model" points="154,308 163,308 163,334 353,334 353,233 362,233"/>
+<polyline class="model" points="154,308 164,308 164,335 352,335 352,458 362,458"/>
+<polyline class="model" points="154,383 165,383 165,411 351,411 351,308 362,308"/>
+<polyline class="model" points="154,383 166,383 166,412 350,412 350,458 362,458"/>
+<polyline class="model" points="154,383 167,383 167,413 349,413 349,233 362,233"/>
+<polyline class="model" points="466,233 491,233 491,233 518,233"/>
+<polyline class="model" points="466,233 492,233 492,308 518,308"/>
+<polyline class="model" points="466,233 493,233 493,383 518,383"/>
+<polyline class="model" points="466,308 494,308 494,308 518,308"/>
+<polyline class="model" points="466,308 495,308 495,233 518,233"/>
+<polyline class="model" points="466,308 489,308 489,383 518,383"/>
+<polyline class="model" points="466,383 490,383 490,233 518,233"/>
+<polyline class="model" points="466,383 474,383 474,421 666,421 666,383 674,383"/>
+<polyline class="model" points="466,383 475,383 475,422 665,422 665,458 674,458"/>
+<polyline class="model" points="466,458 493,458 493,458 518,458"/>
+<polyline class="model" points="466,458 494,458 494,383 518,383"/>
+<polyline class="model" points="466,458 495,458 495,533 518,533"/>
+<polyline class="model" points="466,533 489,533 489,233 518,233"/>
+<polyline class="model" points="466,533 480,533 480,577 660,577 660,458 674,458"/>
+<polyline class="model" points="466,533 481,533 481,578 659,578 659,383 674,383"/>
+<polyline class="model" points="466,608 492,608 492,233 518,233"/>
+<polyline class="model" points="466,608 483,608 483,630 657,630 657,458 674,458"/>
+<polyline class="model" points="466,608 471,608 471,631 669,631 669,383 674,383"/>
+<polyline class="model" points="466,683 495,683 495,233 518,233"/>
+<polyline class="model" points="466,683 473,683 473,708 667,708 667,458 674,458"/>
+<polyline class="model" points="466,683 474,683 474,709 666,709 666,383 674,383"/>
+<polyline class="model" points="622,233 647,233 647,383 674,383"/>
+<polyline class="model" points="622,233 648,233 648,458 674,458"/>
+<polyline class="model" points="622,233 649,233 649,533 674,533"/>
+<polyline class="model" points="622,308 650,308 650,383 674,383"/>
+<polyline class="model" points="622,308 651,308 651,458 674,458"/>
+<polyline class="model" points="622,308 645,308 645,533 674,533"/>
+<polyline class="model" points="622,383 646,383 646,383 674,383"/>
+<polyline class="model" points="622,383 647,383 647,458 674,458"/>
+<polyline class="model" points="622,383 648,383 648,533 674,533"/>
+<polyline class="model" points="622,458 649,458 649,458 674,458"/>
+<polyline class="model" points="622,458 650,458 650,533 674,533"/>
+<polyline class="model" points="622,458 651,458 651,383 674,383"/>
+<polyline class="model" points="622,533 645,533 645,533 674,533"/>
+<polyline class="model" points="622,533 646,533 646,458 674,458"/>
+<polyline class="model" points="622,533 647,533 647,383 674,383"/>
+<polyline class="model" points="622,608 648,608 648,533 674,533"/>
+<polyline class="model" points="622,608 649,608 649,458 674,458"/>
+<polyline class="model" points="622,608 650,608 650,383 674,383"/>
+<polyline class="model" points="622,683 651,683 651,533 674,533"/>
+<polyline class="model" points="622,683 645,683 645,458 674,458"/>
+<polyline class="model" points="622,683 646,683 646,383 674,383"/>
+<polyline class="model" points="622,758 647,758 647,533 674,533"/>
+<polyline class="model" points="622,758 648,758 648,458 674,458"/>
+<polyline class="model" points="622,758 649,758 649,383 674,383"/>
+<polyline class="model" points="622,833 650,833 650,533 674,533"/>
+<polyline class="model" points="622,833 651,833 651,458 674,458"/>
+<polyline class="model" points="622,833 645,833 645,383 674,383"/>
+<polyline class="model" points="778,383 802,383 802,383 830,383"/>
+<polyline class="model" points="778,383 803,383 803,308 830,308"/>
+<polyline class="model" points="778,383 804,383 804,458 830,458"/>
+<polyline class="model" points="778,458 805,458 805,458 830,458"/>
+<polyline class="model" points="778,458 806,458 806,533 830,533"/>
+<polyline class="model" points="778,458 807,458 807,383 830,383"/>
+<polyline class="model" points="778,533 801,533 801,533 830,533"/>
+<polyline class="model" points="778,533 802,533 802,458 830,458"/>
+<polyline class="model" points="778,533 803,533 803,608 830,608"/>
+<polyline class="model" points="934,233 960,233 960,308 986,308"/>
+<polyline class="model" points="934,233 961,233 961,383 986,383"/>
+<polyline class="model" points="934,233 962,233 962,458 986,458"/>
+<polyline class="model" points="934,308 963,308 963,308 986,308"/>
+<polyline class="model" points="934,308 944,308 944,350 1132,350 1132,233 1142,233"/>
+<polyline class="model" points="934,308 945,308 945,351 1287,351 1287,383 1298,383"/>
+<polyline class="model" points="934,383 959,383 959,308 986,308"/>
+<polyline class="model" points="934,383 947,383 947,428 1129,428 1129,233 1142,233"/>
+<polyline class="model" points="934,383 948,383 948,429 1284,429 1284,383 1298,383"/>
+<polyline class="model" points="934,458 962,458 962,458 986,458"/>
+<polyline class="model" points="934,458 963,458 963,383 986,383"/>
+<polyline class="model" points="934,458 957,458 957,533 986,533"/>
+<polyline class="model" points="934,533 958,533 958,533 986,533"/>
+<polyline class="model" points="934,533 959,533 959,608 986,608"/>
+<polyline class="model" points="934,533 960,533 960,458 986,458"/>
+<polyline class="model" points="934,608 961,608 961,608 986,608"/>
+<polyline class="model" points="934,608 962,608 962,533 986,533"/>
+<polyline class="model" points="934,608 963,608 963,458 986,458"/>
+<polyline class="model" points="934,683 957,683 957,608 986,608"/>
+<polyline class="model" points="934,683 958,683 958,533 986,533"/>
+<polyline class="model" points="934,683 959,683 959,458 986,458"/>
+<polyline class="model" points="934,758 960,758 960,608 986,608"/>
+<polyline class="model" points="934,758 961,758 961,533 986,533"/>
+<polyline class="model" points="934,758 962,758 962,458 986,458"/>
+<polyline class="model" points="934,833 963,833 963,608 986,608"/>
+<polyline class="model" points="934,833 957,833 957,533 986,533"/>
+<polyline class="model" points="934,833 958,833 958,458 986,458"/>
+<polyline class="model" points="1090,308 1115,308 1115,233 1142,233"/>
+<polyline class="model" points="1090,308 1098,308 1098,349 1290,349 1290,383 1298,383"/>
+<polyline class="model" points="1090,308 1099,308 1099,350 1601,350 1601,233 1610,233"/>
+<polyline class="model" points="1090,383 1118,383 1118,383 1142,383"/>
+<polyline class="model" points="1090,383 1119,383 1119,308 1142,308"/>
+<polyline class="model" points="1090,383 1113,383 1113,458 1142,458"/>
+<polyline class="model" points="1090,458 1114,458 1114,458 1142,458"/>
+<polyline class="model" points="1090,458 1115,458 1115,383 1142,383"/>
+<polyline class="model" points="1090,458 1116,458 1116,533 1142,533"/>
+<polyline class="model" points="1090,533 1117,533 1117,533 1142,533"/>
+<polyline class="model" points="1090,533 1118,533 1118,458 1142,458"/>
+<polyline class="model" points="1090,533 1119,533 1119,608 1142,608"/>
+<polyline class="model" points="1090,608 1113,608 1113,608 1142,608"/>
+<polyline class="model" points="1090,608 1114,608 1114,533 1142,533"/>
+<polyline class="model" points="1090,608 1115,608 1115,683 1142,683"/>
+<polyline class="model" points="1246,233 1272,233 1272,308 1298,308"/>
+<polyline class="model" points="1246,233 1273,233 1273,383 1298,383"/>
+<polyline class="model" points="1246,233 1274,233 1274,458 1298,458"/>
+<polyline class="model" points="1246,308 1275,308 1275,308 1298,308"/>
+<polyline class="model" points="1246,308 1269,308 1269,383 1298,383"/>
+<polyline class="model" points="1246,308 1270,308 1270,458 1298,458"/>
+<polyline class="model" points="1246,383 1271,383 1271,383 1298,383"/>
+<polyline class="model" points="1246,383 1272,383 1272,308 1298,308"/>
+<polyline class="model" points="1246,383 1273,383 1273,458 1298,458"/>
+<polyline class="model" points="1246,458 1274,458 1274,458 1298,458"/>
+<polyline class="model" points="1246,458 1275,458 1275,383 1298,383"/>
+<polyline class="model" points="1246,458 1269,458 1269,533 1298,533"/>
+<polyline class="model" points="1246,533 1270,533 1270,533 1298,533"/>
+<polyline class="model" points="1246,533 1271,533 1271,458 1298,458"/>
+<polyline class="model" points="1246,533 1272,533 1272,383 1298,383"/>
+<polyline class="model" points="1246,608 1273,608 1273,533 1298,533"/>
+<polyline class="model" points="1246,608 1274,608 1274,458 1298,458"/>
+<polyline class="model" points="1246,608 1275,608 1275,383 1298,383"/>
+<polyline class="model" points="1246,683 1269,683 1269,533 1298,533"/>
+<polyline class="model" points="1246,683 1270,683 1270,458 1298,458"/>
+<polyline class="model" points="1246,683 1271,683 1271,383 1298,383"/>
+<polyline class="model" points="1246,758 1272,758 1272,533 1298,533"/>
+<polyline class="model" points="1246,758 1273,758 1273,458 1298,458"/>
+<polyline class="model" points="1246,758 1274,758 1274,383 1298,383"/>
+<polyline class="model" points="1246,833 1275,833 1275,533 1298,533"/>
+<polyline class="model" points="1246,833 1269,833 1269,458 1298,458"/>
+<polyline class="model" points="1246,833 1270,833 1270,383 1298,383"/>
+<polyline class="model" points="1402,308 1427,308 1427,308 1454,308"/>
+<polyline class="model" points="1402,308 1428,308 1428,233 1454,233"/>
+<polyline class="model" points="1402,308 1414,308 1414,342 1754,342 1754,308 1766,308"/>
+<polyline class="model" points="1402,383 1430,383 1430,308 1454,308"/>
+<polyline class="model" points="1402,383 1431,383 1431,233 1454,233"/>
+<polyline class="model" points="1402,383 1417,383 1417,420 1751,420 1751,383 1766,383"/>
+<polyline class="model" points="1402,458 1426,458 1426,308 1454,308"/>
+<polyline class="model" points="1402,458 1427,458 1427,233 1454,233"/>
+<polyline class="model" points="1402,458 1407,458 1407,498 1761,498 1761,458 1766,458"/>
+<polyline class="model" points="1402,533 1429,533 1429,308 1454,308"/>
+<polyline class="model" points="1402,533 1430,533 1430,233 1454,233"/>
+<polyline class="model" points="1402,533 1410,533 1410,576 1758,576 1758,533 1766,533"/>
+<polyline class="model" points="1558,233 1567,233 1567,277 1757,277 1757,233 1766,233"/>
+<polyline class="model" points="1558,233 1568,233 1568,278 1756,278 1756,308 1766,308"/>
+<polyline class="model" points="1558,233 1569,233 1569,279 1755,279 1755,383 1766,383"/>
+<polyline class="model" points="1558,308 1570,308 1570,330 1754,330 1754,308 1766,308"/>
+<polyline class="model" points="1558,308 1571,308 1571,331 1753,331 1753,383 1766,383"/>
+<polyline class="model" points="1558,308 1572,308 1572,332 1752,332 1752,233 1766,233"/>
+<polyline class="chain" points="778,233 783,233 783,115 1293,115 1293,233 1298,233"/>
+<polyline class="chain" points="1402,233 1408,233 1408,126 668,126 668,233 674,233"/>
+<polyline class="chain" points="1397,225 1414,225 1414,241 1397,241"/>
+<polyline class="chain" points="1402,233 1410,233 1410,148 978,148 978,233 986,233"/>
+<polyline class="chain" points="1402,233 1411,233 1411,159 665,159 665,308 674,308"/>
+<polyline class="chain" points="778,308 788,308 788,170 664,170 664,233 674,233"/>
+<polyline class="chain" points="778,308 789,308 789,181 1755,181 1755,233 1766,233"/>
+<polyline class="chain" points="773,300 795,300 795,316 773,316"/>
+<ellipse class="nodes" cx="102" cy="233" rx="52" ry="18"/>
+<text x="102" y="239" class="">T1590</text>
+<ellipse class="nodes" cx="102" cy="308" rx="52" ry="18"/>
+<text x="102" y="314" class="">T1592</text>
+<ellipse class="nodes" cx="102" cy="383" rx="52" ry="18"/>
+<text x="102" y="389" class="">T1595</text>
+<ellipse class="nodes" cx="414" cy="233" rx="52" ry="18"/>
+<text x="414" y="239" class="">T1574.006</text>
+<ellipse class="nodes" cx="414" cy="308" rx="52" ry="18"/>
+<text x="414" y="314" class="">T1574.007</text>
+<ellipse class="nodes" cx="414" cy="383" rx="52" ry="18"/>
+<text x="414" y="389" class="">T1574.010</text>
+<ellipse class="nodes" cx="414" cy="458" rx="52" ry="18"/>
+<text x="414" y="464" class="">T1574.011</text>
+<ellipse class="nodes" cx="414" cy="533" rx="52" ry="18"/>
+<text x="414" y="539" class="">T1574.002</text>
+<ellipse class="nodes" cx="414" cy="608" rx="52" ry="18"/>
+<text x="414" y="614" class="">T1574.005</text>
+<ellipse class="nodes" cx="414" cy="683" rx="52" ry="18"/>
+<text x="414" y="689" class="">T1574.008</text>
+<ellipse class="nodes" cx="570" cy="233" rx="52" ry="18"/>
+<text x="570" y="239" class="">T1505.005</text>
+<ellipse class="nodes" cx="570" cy="308" rx="52" ry="18"/>
+<text x="570" y="314" class="">T1037</text>
+<ellipse class="nodes" cx="570" cy="383" rx="52" ry="18"/>
+<text x="570" y="389" class="">T1542.003</text>
+<ellipse class="nodes" cx="570" cy="458" rx="52" ry="18"/>
+<text x="570" y="464" class="">T1543</text>
+<ellipse class="nodes" cx="570" cy="533" rx="52" ry="18"/>
+<text x="570" y="539" class="">T1543.001</text>
+<ellipse class="nodes" cx="570" cy="608" rx="52" ry="18"/>
+<text x="570" y="614" class="">T1543.003</text>
+<ellipse class="nodes" cx="570" cy="683" rx="52" ry="18"/>
+<text x="570" y="689" class="">T1543.004</text>
+<ellipse class="nodes" cx="570" cy="758" rx="52" ry="18"/>
+<text x="570" y="764" class="">T1546.001</text>
+<ellipse class="nodes" cx="570" cy="833" rx="52" ry="18"/>
+<text x="570" y="839" class="">T1546.004</text>
+<ellipse class="primary" cx="726" cy="233" rx="52" ry="18"/>
+<text x="726" y="239" class="">T1068</text>
+<ellipse class="primary" cx="726" cy="308" rx="52" ry="18"/>
+<text x="726" y="314" class="">T1611</text>
+<ellipse class="nodes" cx="726" cy="383" rx="52" ry="18"/>
+<text x="726" y="389" class="">T1548</text>
+<ellipse class="nodes" cx="726" cy="458" rx="52" ry="18"/>
+<text x="726" y="464" class="">T1134.001</text>
+<ellipse class="nodes" cx="726" cy="533" rx="52" ry="18"/>
+<text x="726" y="539" class="">T1134</text>
+<ellipse class="nodes" cx="882" cy="233" rx="52" ry="18"/>
+<text x="882" y="239" class="">T1562.003</text>
+<ellipse class="nodes" cx="882" cy="308" rx="52" ry="18"/>
+<text x="882" y="314" class="">T1027</text>
+<ellipse class="nodes" cx="882" cy="383" rx="52" ry="18"/>
+<text x="882" y="389" class="">T1036.001</text>
+<ellipse class="nodes" cx="882" cy="458" rx="52" ry="18"/>
+<text x="882" y="464" class="">T1027.009</text>
+<ellipse class="nodes" cx="882" cy="533" rx="52" ry="18"/>
+<text x="882" y="539" class="">T1014</text>
+<ellipse class="nodes" cx="882" cy="608" rx="52" ry="18"/>
+<text x="882" y="614" class="">T1562.001</text>
+<ellipse class="nodes" cx="882" cy="683" rx="52" ry="18"/>
+<text x="882" y="689" class="">T1562.002</text>
+<ellipse class="nodes" cx="882" cy="758" rx="52" ry="18"/>
+<text x="882" y="764" class="">T1562.004</text>
+<ellipse class="nodes" cx="882" cy="833" rx="52" ry="18"/>
+<text x="882" y="839" class="">T1562.007</text>
+<ellipse class="primary" cx="1038" cy="233" rx="52" ry="18"/>
+<text x="1038" y="239" class="">T1552</text>
+<ellipse class="nodes" cx="1038" cy="308" rx="52" ry="18"/>
+<text x="1038" y="314" class="">T1539</text>
+<ellipse class="nodes" cx="1038" cy="383" rx="52" ry="18"/>
+<text x="1038" y="389" class="">T1040</text>
+<ellipse class="nodes" cx="1038" cy="458" rx="52" ry="18"/>
+<text x="1038" y="464" class="">T1557</text>
+<ellipse class="nodes" cx="1038" cy="533" rx="52" ry="18"/>
+<text x="1038" y="539" class="">T1111</text>
+<ellipse class="nodes" cx="1038" cy="608" rx="52" ry="18"/>
+<text x="1038" y="614" class="">T1552.004</text>
+<ellipse class="nodes" cx="1194" cy="233" rx="52" ry="18"/>
+<text x="1194" y="239" class="">T1083</text>
+<ellipse class="nodes" cx="1194" cy="308" rx="52" ry="18"/>
+<text x="1194" y="314" class="">T1007</text>
+<ellipse class="nodes" cx="1194" cy="383" rx="52" ry="18"/>
+<text x="1194" y="389" class="">T1016</text>
+<ellipse class="nodes" cx="1194" cy="458" rx="52" ry="18"/>
+<text x="1194" y="464" class="">T1018</text>
+<ellipse class="nodes" cx="1194" cy="533" rx="52" ry="18"/>
+<text x="1194" y="539" class="">T1033</text>
+<ellipse class="nodes" cx="1194" cy="608" rx="52" ry="18"/>
+<text x="1194" y="614" class="">T1046</text>
+<ellipse class="nodes" cx="1194" cy="683" rx="52" ry="18"/>
+<text x="1194" y="689" class="">T1049</text>
+<ellipse class="nodes" cx="1194" cy="758" rx="52" ry="18"/>
+<text x="1194" y="764" class="">T1057</text>
+<ellipse class="nodes" cx="1194" cy="833" rx="52" ry="18"/>
+<text x="1194" y="839" class="">T1069</text>
+<ellipse class="primary" cx="1350" cy="233" rx="52" ry="18"/>
+<text x="1350" y="239" class="">T1210</text>
+<ellipse class="nodes" cx="1350" cy="308" rx="52" ry="18"/>
+<text x="1350" y="314" class="">T1080</text>
+<ellipse class="nodes" cx="1350" cy="383" rx="52" ry="18"/>
+<text x="1350" y="389" class="">T1550.004</text>
+<ellipse class="nodes" cx="1350" cy="458" rx="52" ry="18"/>
+<text x="1350" y="464" class="">T1550.001</text>
+<ellipse class="nodes" cx="1350" cy="533" rx="52" ry="18"/>
+<text x="1350" y="539" class="">T1563</text>
+<ellipse class="nodes" cx="1506" cy="233" rx="52" ry="18"/>
+<text x="1506" y="239" class="">T1185</text>
+<ellipse class="nodes" cx="1506" cy="308" rx="52" ry="18"/>
+<text x="1506" y="314" class="">T1005</text>
+<ellipse class="nodes" cx="1662" cy="233" rx="52" ry="18"/>
+<text x="1662" y="239" class="">T1090.001</text>
+<ellipse class="primary" cx="1818" cy="233" rx="52" ry="18"/>
+<text x="1818" y="239" class="">T1499</text>
+<ellipse class="nodes" cx="1818" cy="308" rx="52" ry="18"/>
+<text x="1818" y="314" class="">T1498.001</text>
+<ellipse class="nodes" cx="1818" cy="383" rx="52" ry="18"/>
+<text x="1818" y="389" class="">T1498.002</text>
+<ellipse class="nodes" cx="1818" cy="458" rx="52" ry="18"/>
+<text x="1818" y="464" class="">T1499.001</text>
+<ellipse class="nodes" cx="1818" cy="533" rx="52" ry="18"/>
+<text x="1818" y="539" class="">T1499.002</text>
+<ellipse class="nodes" cx="1818" cy="608" rx="52" ry="18"/>
+<text x="1818" y="614" class="">T1499.003</text>
+<line x1="28" y1="900" x2="1892" y2="900" stroke="#999"/>
+<polyline class="chain" points="77,930 149,930"/>
+<text x="165" y="936" class="label">Переход цепочки сценария</text>
+<polyline class="model" points="638,930 710,930"/>
+<text x="726" y="936" class="label">Переход по общему компоненту (модельный)</text>
+<ellipse class="primary" cx="1330" cy="930" rx="38" ry="15"/>
+<text x="1383" y="936" class="label">Техника расчётных цепочек S1–S4</text>
+<text x="960" y="977" class="">Групп сценариев: 11. Состав техник по связкам базы знаний для 70 CVE ДС-2.</text>
 </svg>

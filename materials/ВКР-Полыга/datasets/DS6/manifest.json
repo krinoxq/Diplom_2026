@@ -1,0 +1,12 @@
+{
+  "inputs": {
+    "DS2/scenarii-gruppy.csv": "36e4538df05f0a614798a2d27e418356565444adba0e6d5d18a3c3f809016950",
+    "DS2/scenarii-zvenya.csv": "71b5e36bf3b030b60b5c00d77c78c6291ba5af8b16619bc929cbe86c3e521a70",
+    "DS2/ds2-cves-enriched.csv": "ffeab345c9e4fe94ce69158c98f89926ac9db515f4b06bd7a55df2c18004ed61",
+    "DS3/frequencies-f.csv": "fc3f2ab9d0580791b8b4bb174d98230ef16f8d1d29f846a761782352b0f2cbd1"
+  },
+  "script_sha256": "c3b09726205019ddab48b4f070e97598890ab7143b65bdc7f95bbf343e870484",
+  "group_count": 11,
+  "link_count": 45,
+  "landscape_count": 22
+}

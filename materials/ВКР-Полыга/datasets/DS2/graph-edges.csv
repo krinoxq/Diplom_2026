@@ -1,12 +1,12 @@
-edge_id,from_node,to_node,technique_id,technique_name,cve_id,component
-E01,N01,N02,T1210,Exploitation of Remote Services,CVE-2025-1974,ingress-nginx
-E02,N02,N03,T1611,Escape to Host,,runc
-E03,N03,N06,T1611,Escape to Host,,runc
-E04,N04,N06,T1611,Escape to Host,,legacy-batch
-E05,N05,N07,T1210,Exploitation of Remote Services,,kubelet
-E06,N06,N07,T1068,Exploitation for Privilege Escalation,,kubelet
-E07,N07,N08,T1210,Exploitation of Remote Services,,kube-apiserver
-E08,N08,N09,T1068,Exploitation for Privilege Escalation,,kube-apiserver
-E09,N08,N10,T1552,Unsecured Credentials,,etcd
-E10,N06,N11,T1499,Endpoint Denial of Service,,portal
-E11,N12,N03,T1611,Escape to Host,CVE-2024-21626,runc
+"edge_id","from_node","to_node","technique_id","technique_name","cve_id","component","edge_type"
+"E01","N01","N02","T1210","Exploitation of Remote Services","CVE-2025-1974","ingress-nginx","действие"
+"E02","N02","N03","T1611","Escape to Host","","runc","действие"
+"E03","N03","N06","T1611","Escape to Host","","runc","действие"
+"E04","N04","N06","T1611","Escape to Host","","legacy-batch","действие"
+"E05","N05","N07","T1210","Exploitation of Remote Services","","kubelet","действие"
+"E06","N06","N07","T1068","Exploitation for Privilege Escalation","","kubelet","зависимость"
+"E07","N07","N08","T1210","Exploitation of Remote Services","","kube-apiserver","действие"
+"E08","N08","N09","T1068","Exploitation for Privilege Escalation","","kube-apiserver","условие"
+"E09","N08","N10","T1552","Unsecured Credentials","","etcd","условие"
+"E10","N06","N11","T1499","Endpoint Denial of Service","","portal","зависимость"
+"E11","N12","N03","T1611","Escape to Host","CVE-2024-21626","runc","действие"

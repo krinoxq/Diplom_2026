@@ -1,0 +1,27 @@
+{
+  "data_status": "модельное",
+  "resource_shares": {
+    "kube-apiserver": 0.2,
+    "etcd": 0.2,
+    "kubelet": 0.1,
+    "containerd": 0.1,
+    "runc": 0.1,
+    "web-frontend": 0.1,
+    "portal-db": 0.1,
+    "legacy-batch": 0.1
+  },
+  "extended_ingress_share": 0.1,
+  "exploit_proxy_with_refs": 0.97,
+  "exploit_proxy_without_refs": 0.91,
+  "p_E05": 0.3,
+  "p_E09": 0.5,
+  "p_E10": 0.5,
+  "alternative_cves": "модельное: независимость альтернатив внутри звена",
+  "probability_scope": "условно на исходную компрометацию и применимость всех выбранных CVE",
+  "maturity_scope": "модельное: число ссылок не подтверждает категорию зрелости CVSS",
+  "damage_scope": "аддитивный индекс по (8),(20),(21), не денежный ущерб",
+  "alpha_scope": "различные CVE самостоятельных действий одного сценария; E03 исключается как следствие",
+  "E08_damage": "дополнение начисленного на E07 ущерба API до полной доли компонента",
+  "cia_allocation": "CVE: средние ДС3 по компоненту; E05: равные доли; E08: Ц; E09: К; E10: Д",
+  "workload_allocation": "N09: три нагрузки поровну; N10: portal-db; N11: web-frontend и portal-db поровну"
+}
