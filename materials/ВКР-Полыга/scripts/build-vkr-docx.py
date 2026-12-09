@@ -1,4 +1,4 @@
-"""Сборка «Полыга К.Ю. ВКР 08.12.26.docx»: копия 12.10 + главы 2 и 3.
+"""Сборка «Полыга К.Ю. ВКР 08.12.26.docx»: копия 12.10 + главы 2–4.
 
 Источник 12.10 не изменяется. Рисунки 2.1/2.2/2.5 вставляются из figures/*.png,
 остальные placeholder'ы переносятся текстом. Маркеры [ИСТОЧНИК: ...] — серым
@@ -29,6 +29,7 @@ FIGURES = {
     "3.3 – Расчётная модель S3 с раскрытием секретов etcd": "ch3-s3.png",
     "3.4 – Расчётная модель S4 с выходом из web-frontend и отказом узла": "ch3-s4.png",
     "3.5 – Модели одиннадцати групп сценариев с границами СТАРТ и СТОП": "ch3-all-groups.png",
+    "4.1 – Первичный и остаточный риск расчётных сценариев": "ch4-risk-comparison.png",
 }
 MARKER = re.compile(r"\[(ТАБЛИЦА|РИСУНОК):\s*(.+?)\]")
 DASHES = str.maketrans({"—": "–", "―": "–"})
@@ -42,6 +43,8 @@ stats = {"par": 0, "tbl": 0, "img": 0}
 
 CHAPTER3_TITLE = ("3 Создание аналитического обеспечения проактивной оценки рисков "
                   "нарушения ИБ инфраструктуры контейнеризации Kubernetes")
+CHAPTER4_TITLE = ("4 Создание аналитического обеспечения проактивного регулирования "
+                  "рисков нарушения ИБ инфраструктуры контейнеризации Kubernetes")
 
 
 def add_par(doc, anchor, style="Normal"):
@@ -231,13 +234,14 @@ def main():
     for md in chapter2_sources():
         build_subsection(doc, anchor, md, chapter2_counts)
 
-    chapter3 = sorted(DRAFT.glob("3.*.md"))
-    if chapter3:
-        head = add_par(doc, anchor, "Heading 1")
-        head.paragraph_format.page_break_before = True
-        head.add_run(CHAPTER3_TITLE)
-        for md in chapter3:
-            build_subsection(doc, anchor, md)
+    for number, title in ((3, CHAPTER3_TITLE), (4, CHAPTER4_TITLE)):
+        sources = sorted(DRAFT.glob(f"{number}.*.md"))
+        if sources:
+            head = add_par(doc, anchor, "Heading 1")
+            head.paragraph_format.page_break_before = True
+            head.add_run(title)
+            for md in sources:
+                build_subsection(doc, anchor, md)
 
     # новые источники главы 2 дописываются в конец списка литературы
     src_file = DRAFT / "gl2-sources.txt"

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="574" viewBox="0 0 1240 574">
+<rect width="1240" height="574" fill="#fff"/>
+<style>text{font-family:"Times New Roman",serif;font-size:23px;fill:#111}.label{font-weight:bold}.tick{font-size:20px;text-anchor:middle}.value{font-size:21px}</style>
+<text x="32" y="43" class="label">Сценарии S1–S3</text>
+<line x1="118.0" x2="118.0" y1="63" y2="265" stroke="#bbb"/>
+<text x="118.0" y="290" class="tick">0</text>
+<line x1="280.0" x2="280.0" y1="63" y2="265" stroke="#bbb"/>
+<text x="280.0" y="290" class="tick">0,0002</text>
+<line x1="442.0" x2="442.0" y1="63" y2="265" stroke="#bbb"/>
+<text x="442.0" y="290" class="tick">0,0004</text>
+<line x1="604.0" x2="604.0" y1="63" y2="265" stroke="#bbb"/>
+<text x="604.0" y="290" class="tick">0,0006</text>
+<line x1="766.0" x2="766.0" y1="63" y2="265" stroke="#bbb"/>
+<text x="766.0" y="290" class="tick">0,0008</text>
+<line x1="928.0" x2="928.0" y1="63" y2="265" stroke="#bbb"/>
+<text x="928.0" y="290" class="tick">0,001</text>
+<text x="38" y="104" class="label">S1</text>
+<rect x="118" y="80" width="687.37" height="18" fill="#454545" stroke="#333"/>
+<text x="819.3664729629222" y="97" class="value">0,00084860</text>
+<rect x="118" y="104" width="247.45" height="18" fill="#d9d9d9" stroke="#333"/>
+<text x="379.45193026665197" y="121" class="value">0,00030550</text>
+<text x="38" y="170" class="label">S2</text>
+<rect x="118" y="146" width="543.98" height="18" fill="#454545" stroke="#333"/>
+<text x="675.9797999999951" y="163" class="value">0,00067158</text>
+<rect x="118" y="170" width="330.01" height="18" fill="#d9d9d9" stroke="#333"/>
+<text x="462.014411999997" y="187" class="value">0,00040743</text>
+<text x="38" y="236" class="label">S3</text>
+<rect x="118" y="212" width="592.17" height="18" fill="#454545" stroke="#333"/>
+<text x="724.167829993879" y="229" class="value">0,00073107</text>
+<rect x="118" y="236" width="36.24" height="18" fill="#d9d9d9" stroke="#333"/>
+<text x="168.2406711956254" y="253" class="value">0,00004474</text>
+<text x="32" y="338" class="label">Сценарий S4 · отдельная шкала</text>
+<line x1="118.0" x2="118.0" y1="358" y2="435" stroke="#bbb"/>
+<text x="118.0" y="460" class="tick">0</text>
+<line x1="280.0" x2="280.0" y1="358" y2="435" stroke="#bbb"/>
+<text x="280.0" y="460" class="tick">0,006</text>
+<line x1="442.0" x2="442.0" y1="358" y2="435" stroke="#bbb"/>
+<text x="442.0" y="460" class="tick">0,012</text>
+<line x1="604.0" x2="604.0" y1="358" y2="435" stroke="#bbb"/>
+<text x="604.0" y="460" class="tick">0,018</text>
+<line x1="766.0" x2="766.0" y1="358" y2="435" stroke="#bbb"/>
+<text x="766.0" y="460" class="tick">0,024</text>
+<line x1="928.0" x2="928.0" y1="358" y2="435" stroke="#bbb"/>
+<text x="928.0" y="460" class="tick">0,03</text>
+<text x="38" y="399" class="label">S4</text>
+<rect x="118" y="375" width="749.40" height="18" fill="#454545" stroke="#333"/>
+<text x="881.4006600000001" y="392" class="value">0,02775558</text>
+<rect x="118" y="399" width="89.93" height="18" fill="#d9d9d9" stroke="#333"/>
+<text x="221.9280792" y="416" class="value">0,00333067</text>
+<rect x="118" y="505" width="35" height="18" fill="#454545" stroke="#333"/>
+<text x="167" y="522" class="">Первичный риск</text>
+<rect x="430" y="505" width="35" height="18" fill="#d9d9d9" stroke="#333"/>
+<text x="479" y="522" class="">Остаточный риск</text>
+<text x="118" y="557" class="">Модельные безразмерные значения</text>
+</svg>
